@@ -2,29 +2,38 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>Varnam Academy of Arts — WhatsApp Group Content Sender</title>
+  <meta name="theme-color" content="#B44B42" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Varnam Sender" />
+  <link id="pwaManifestLink" rel="manifest" />
+  <link id="pwaFaviconLink" rel="icon" type="image/png" />
+  <link id="pwaAppleIconLink" rel="apple-touch-icon" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
   <script>
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
           },
           colors: {
+            ivory: '#FAF8F5',
+            charcoal: '#262322',
+            warmborder: '#E8E2DA',
             terracotta: '#B44B42',
             terracottaHover: '#963B33',
             terracottaSoft: '#FDF3F2',
             marigold: '#D49A2A',
             marigoldSoft: '#E8BC5A',
-            marigoldCream: '#FEF9EC',
-            ivory: '#FAF8F5',
-            warmborder: '#E8E2DA',
-            charcoal: '#262322',
+            marigoldCream: '#FEF9EC'
           }
         }
       }
@@ -32,42 +41,34 @@
   </script>
   <style>
     body {
-      font-family: 'Inter', system-ui, -apple-system, sans-serif;
       background-color: #FAF8F5;
       color: #262322;
-      overflow-x: hidden;
       -webkit-tap-highlight-color: transparent;
     }
-
     .drawer-backdrop {
-      transition: opacity 0.22s ease;
+      transition: opacity 0.25s ease;
     }
     .drawer-panel {
-      transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
     }
-
     .custom-scroll::-webkit-scrollbar {
       width: 6px;
+      height: 6px;
     }
     .custom-scroll::-webkit-scrollbar-thumb {
-      background: #DFD7CC;
+      background: #D6CEC3;
       border-radius: 9999px;
     }
   </style>
 </head>
-<body class="min-h-screen bg-ivory text-charcoal antialiased">
-  <!-- Sticky Top Brand & GitHub Setup Header -->
+<body class="min-h-screen font-sans antialiased bg-ivory text-charcoal">
+  <!-- Sticky Warm-White Brand Header -->
   <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-warmborder">
-    <div class="max-w-2xl mx-auto px-4 py-3.5 flex items-center justify-between gap-3">
+    <div class="max-w-2xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
       <div class="flex items-center gap-3 min-w-0">
-        <!-- Brand Monogram Emblem -->
-        <div class="w-10 h-10 rounded-xl bg-terracotta text-white flex items-center justify-center shrink-0 shadow-sm border border-marigoldSoft/40">
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
-            <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
-            <path d="M2 2l7.586 7.586"></path>
-            <circle cx="11" cy="11" r="2"></circle>
-          </svg>
+        <!-- Varnam Monogram Emblem -->
+        <div class="w-10 h-10 rounded-2xl bg-terracotta text-white flex items-center justify-center font-extrabold text-lg shadow-sm border border-marigoldSoft/60 shrink-0">
+          V
         </div>
         <div class="min-w-0">
           <p class="text-[11px] font-bold uppercase tracking-wider text-terracotta truncate">
@@ -79,20 +80,69 @@
         </div>
       </div>
 
-      <!-- GitHub Setup Drawer Trigger -->
-      <button
-        id="openSetupBtn"
-        type="button"
-        class="px-3.5 py-2 rounded-xl text-xs font-bold bg-marigoldCream hover:bg-amber-100 text-amber-950 border border-marigoldSoft flex items-center gap-1.5 shrink-0 transition cursor-pointer"
-      >
-        <svg class="w-3.5 h-3.5 text-amber-900" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="3"></circle>
-          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
-        </svg>
-        <span>GitHub Setup</span>
-      </button>
+      <!-- Header Actions: Install App + GitHub Setup -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button
+          id="installAppBtn"
+          type="button"
+          class="hidden px-3 py-2 rounded-xl text-xs font-extrabold bg-terracotta hover:bg-terracottaHover text-white shadow-sm items-center gap-1.5 transition cursor-pointer"
+        >
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Install App</span>
+        </button>
+
+        <button
+          id="openSetupBtn"
+          type="button"
+          class="px-3.5 py-2 rounded-xl text-xs font-bold bg-marigoldCream hover:bg-amber-100 text-amber-950 border border-marigoldSoft flex items-center gap-1.5 shrink-0 transition cursor-pointer"
+        >
+          <svg class="w-3.5 h-3.5 text-amber-900" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+          <span>GitHub Setup</span>
+        </button>
+      </div>
     </div>
   </header>
+
+  <!-- Mobile App Install Callout Strip (Auto-hides once installed as standalone app) -->
+  <div id="mobileInstallCallout" class="hidden max-w-2xl mx-auto px-4 pt-3">
+    <div class="rounded-2xl bg-charcoal text-white px-4 py-3 flex items-center justify-between gap-3 shadow-sm">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-terracotta border border-marigoldSoft/50 flex items-center justify-center font-extrabold text-sm shrink-0">
+          V
+        </div>
+        <div class="min-w-0">
+          <p class="text-xs font-extrabold truncate">Install Varnam Sender on Your Phone</p>
+          <p id="installCalloutSubtitle" class="text-[11px] text-stone-300 truncate">
+            Add to your home screen for 1-tap full-screen access
+          </p>
+        </div>
+      </div>
+      <div class="flex items-center gap-1.5 shrink-0">
+        <button
+          id="bannerInstallBtn"
+          type="button"
+          class="px-3 py-1.5 rounded-xl text-xs font-extrabold bg-marigold hover:bg-amber-500 text-charcoal transition cursor-pointer"
+        >
+          Install
+        </button>
+        <button
+          id="dismissInstallBannerBtn"
+          type="button"
+          aria-label="Dismiss install banner"
+          class="w-7 h-7 rounded-lg text-stone-400 hover:text-white hover:bg-white/10 flex items-center justify-center text-xs cursor-pointer"
+        >
+          ✕
+        </button>
+      </div>
+    </div>
+  </div>
 
   <!-- Main Mobile-First Container -->
   <main class="max-w-2xl mx-auto px-4 py-5 space-y-4">
@@ -2514,7 +2564,231 @@ Celebrate the final day of 2026 by sharing a collage or photo of your child's fa
       renderApp();
     });
 
+    // =========================================================================
+    // 8. MOBILE INSTALLABLE PWA BOOTSTRAP (ICON, MANIFEST & SERVICE WORKER)
+    // =========================================================================
+    function generateVarnamAppIcon(size) {
+      const canvas = document.createElement('canvas');
+      canvas.width = size;
+      canvas.height = size;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return '';
+
+      // Rounded Terracotta Card Background
+      const radius = Math.round(size * 0.22);
+      ctx.fillStyle = '#B44B42';
+      ctx.beginPath();
+      ctx.moveTo(radius, 0);
+      ctx.lineTo(size - radius, 0);
+      ctx.quadraticCurveTo(size, 0, size, radius);
+      ctx.lineTo(size, size - radius);
+      ctx.quadraticCurveTo(size, size, size - radius, size);
+      ctx.lineTo(radius, size);
+      ctx.quadraticCurveTo(0, size, 0, size - radius);
+      ctx.lineTo(0, radius);
+      ctx.quadraticCurveTo(0, 0, radius, 0);
+      ctx.closePath();
+      ctx.fill();
+
+      // Marigold Gold Inner Frame
+      const pad = Math.round(size * 0.08);
+      const innerR = Math.round(radius * 0.78);
+      ctx.strokeStyle = '#E8BC5A';
+      ctx.lineWidth = Math.max(3, Math.round(size * 0.024));
+      ctx.beginPath();
+      ctx.moveTo(pad + innerR, pad);
+      ctx.lineTo(size - pad - innerR, pad);
+      ctx.quadraticCurveTo(size - pad, pad, size - pad, pad + innerR);
+      ctx.lineTo(size - pad, size - pad - innerR);
+      ctx.quadraticCurveTo(size - pad, size - pad, size - pad - innerR, size - pad);
+      ctx.lineTo(pad + innerR, size - pad);
+      ctx.quadraticCurveTo(pad, size - pad, pad, size - pad - innerR);
+      ctx.lineTo(pad, pad + innerR);
+      ctx.quadraticCurveTo(pad, pad, pad + innerR, pad);
+      ctx.closePath();
+      ctx.stroke();
+
+      // Stylized "V" Monogram
+      const cx = size / 2;
+      const topY = size * 0.28;
+      const botY = size * 0.74;
+      const leftX = size * 0.27;
+      const rightX = size * 0.73;
+      const thick = size * 0.115;
+
+      ctx.fillStyle = '#FAF8F5';
+      ctx.beginPath();
+      ctx.moveTo(leftX, topY);
+      ctx.lineTo(leftX + thick, topY);
+      ctx.lineTo(cx + thick * 0.3, botY);
+      ctx.lineTo(cx - thick * 0.5, botY);
+      ctx.closePath();
+      ctx.fill();
+
+      ctx.fillStyle = '#E8BC5A';
+      ctx.beginPath();
+      ctx.moveTo(rightX - thick, topY);
+      ctx.lineTo(rightX, topY);
+      ctx.lineTo(cx + thick * 0.5, botY);
+      ctx.lineTo(cx - thick * 0.3, botY);
+      ctx.closePath();
+      ctx.fill();
+
+      // Paint Accent Dot
+      ctx.fillStyle = '#FEF9EC';
+      ctx.beginPath();
+      ctx.arc(cx, size * 0.27, size * 0.052, 0, Math.PI * 2);
+      ctx.fill();
+
+      return canvas.toDataURL('image/png');
+    }
+
+    function initInstallablePwa() {
+      const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+      const isIos = /iphone|ipad|ipod/i.test(window.navigator.userAgent);
+
+      // Generate PNG icons dynamically so single-file deployment works out-of-the-box
+      const icon192 = generateVarnamAppIcon(192);
+      const icon512 = generateVarnamAppIcon(512);
+
+      if (icon192) {
+        document.getElementById('pwaFaviconLink')?.setAttribute('href', icon192);
+        document.getElementById('pwaAppleIconLink')?.setAttribute('href', icon192);
+      }
+
+      // Attach dynamic Web App Manifest
+      try {
+        const startUrl = window.location.origin.startsWith('http')
+          ? `${window.location.origin}${window.location.pathname}`
+          : './';
+        const manifestObj = {
+          name: 'Varnam Academy of Arts — WhatsApp Group Content Sender',
+          short_name: 'Varnam Sender',
+          description: 'Send daily December Art Challenge posters, captions, welcome rules & lead invites to WhatsApp.',
+          start_url: startUrl,
+          scope: window.location.origin.startsWith('http') ? `${window.location.origin}/` : './',
+          display: 'standalone',
+          orientation: 'portrait',
+          background_color: '#FAF8F5',
+          theme_color: '#B44B42',
+          icons: [
+            ...(icon192 ? [{ src: icon192, sizes: '192x192', type: 'image/png', purpose: 'any maskable' }] : []),
+            ...(icon512 ? [{ src: icon512, sizes: '512x512', type: 'image/png', purpose: 'any maskable' }] : [])
+          ]
+        };
+        const manifestBlob = new Blob([JSON.stringify(manifestObj)], { type: 'application/manifest+json' });
+        const manifestUrl = URL.createObjectURL(manifestBlob);
+        document.getElementById('pwaManifestLink')?.setAttribute('href', manifestUrl);
+      } catch {
+        // Ignore in restricted sandboxed previews
+      }
+
+      // Register lightweight Service Worker when hosted over HTTPS/localhost
+      if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
+        const swScript = `
+          const CACHE_NAME = 'varnam-sender-v1';
+          self.addEventListener('install', (e) => {
+            self.skipWaiting();
+          });
+          self.addEventListener('activate', (e) => {
+            e.waitUntil(self.clients.claim());
+          });
+          self.addEventListener('fetch', (e) => {
+            if (e.request.method !== 'GET') return;
+            e.respondWith(
+              fetch(e.request)
+                .then((res) => {
+                  const copy = res.clone();
+                  caches.open(CACHE_NAME).then((c) => c.put(e.request, copy)).catch(() => {});
+                  return res;
+                })
+                .catch(() => caches.match(e.request))
+            );
+          });
+        `;
+        try {
+          const swBlob = new Blob([swScript], { type: 'application/javascript' });
+          const swUrl = URL.createObjectURL(swBlob);
+          navigator.serviceWorker.register(swUrl).catch(() => {});
+        } catch {
+          // Blob SW may be restricted in certain browsers; manifest still enables Add to Home Screen
+        }
+      }
+
+      let deferredInstallPrompt = null;
+      const headerInstallBtn = document.getElementById('installAppBtn');
+      const mobileCallout = document.getElementById('mobileInstallCallout');
+      const bannerInstallBtn = document.getElementById('bannerInstallBtn');
+      const calloutSubtitle = document.getElementById('installCalloutSubtitle');
+      const dismissBtn = document.getElementById('dismissInstallBannerBtn');
+
+      function showInstallUI(mode) {
+        if (isStandalone) return;
+        if (headerInstallBtn) {
+          headerInstallBtn.classList.remove('hidden');
+          headerInstallBtn.classList.add('flex');
+        }
+        if (mobileCallout && !sessionStorage.getItem('varnam_install_dismissed')) {
+          mobileCallout.classList.remove('hidden');
+        }
+        if (mode === 'ios' && calloutSubtitle && bannerInstallBtn) {
+          calloutSubtitle.textContent = 'Tap Share (□↑) in Safari → Add to Home Screen';
+          bannerInstallBtn.textContent = 'How to Add';
+        }
+      }
+
+      window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        deferredInstallPrompt = e;
+        showInstallUI('prompt');
+      });
+
+      window.addEventListener('appinstalled', () => {
+        deferredInstallPrompt = null;
+        headerInstallBtn?.classList.add('hidden');
+        mobileCallout?.classList.add('hidden');
+        setBannerStatus('Installed <strong>Varnam Sender</strong> on your home screen! Open it anytime like a native app.', 'success');
+      });
+
+      if (!isStandalone && isIos) {
+        showInstallUI('ios');
+      }
+
+      async function triggerInstallFlow() {
+        if (deferredInstallPrompt) {
+          deferredInstallPrompt.prompt();
+          const choice = await deferredInstallPrompt.userChoice;
+          if (choice && choice.outcome === 'accepted') {
+            deferredInstallPrompt = null;
+            headerInstallBtn?.classList.add('hidden');
+            mobileCallout?.classList.add('hidden');
+          }
+          return;
+        }
+
+        if (isIos) {
+          setBannerStatus(
+            'To install on iPhone/iPad: open this link in <strong>Safari</strong>, tap the <strong>Share</strong> icon (square with ↑ arrow), and choose <strong>Add to Home Screen</strong>.',
+            'info'
+          );
+        } else {
+          setBannerStatus(
+            'To install on Android/Desktop: tap your browser menu (<strong>⋮</strong>) in the top-right corner and select <strong>Install app</strong> or <strong>Add to Home screen</strong>.',
+            'info'
+          );
+        }
+      }
+
+      headerInstallBtn?.addEventListener('click', triggerInstallFlow);
+      bannerInstallBtn?.addEventListener('click', triggerInstallFlow);
+      dismissBtn?.addEventListener('click', () => {
+        sessionStorage.setItem('varnam_install_dismissed', '1');
+        mobileCallout?.classList.add('hidden');
+      });
+    }
+
     // Initial Boot
+    initInstallablePwa();
     setMainTab('activities');
     bindOneToOneInviteEvents();
     renderOneToOneInviteCard();

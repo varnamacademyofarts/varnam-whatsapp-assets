@@ -71,7 +71,7 @@
         </div>
         <div class="min-w-0">
           <p class="text-[11px] font-bold uppercase tracking-wider text-terracotta truncate">
-            December Art Challenge 2026 · Week 1
+            December Art Challenge 2026 · Weeks 1–5
           </p>
           <h1 class="text-base sm:text-lg font-extrabold text-charcoal truncate">
             Varnam Academy of Arts
@@ -101,7 +101,7 @@
     <section class="bg-white rounded-2xl border border-warmborder p-4 border-l-4 border-l-terracotta space-y-2">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-marigoldCream text-amber-950 border border-marigoldSoft">
-          Week 1: Drawing &amp; Colouring
+          Weeks 1 – 5 · Days 1 to 15 Ready
         </span>
         <span id="repoStatusPill" class="text-[11px] font-mono text-stone-500 truncate max-w-full">
           varnamacademyofarts/varnam-whatsapp-assets
@@ -121,8 +121,30 @@
     >
       <span class="mt-1 w-2.5 h-2.5 rounded-full bg-emerald-600 shrink-0"></span>
       <div class="leading-relaxed min-w-0 flex-1">
-        Connected to <code>varnamacademyofarts/varnam-whatsapp-assets</code>. All 3 Week 1 posters are loaded and ready to share!
+        Connected to <code>varnamacademyofarts/varnam-whatsapp-assets</code>. All 15 posters across Weeks 1–5 are loaded and ready to share!
       </div>
+    </div>
+
+    <!-- Week Filter Pills -->
+    <div id="weekFilterBar" class="flex items-center gap-1.5 overflow-x-auto pb-0.5">
+      <button type="button" data-week-filter="ALL" class="px-3 py-1.5 rounded-full text-xs font-bold bg-charcoal text-white shrink-0 transition cursor-pointer">
+        All Weeks (15)
+      </button>
+      <button type="button" data-week-filter="Week 1" class="px-3 py-1.5 rounded-full text-xs font-bold bg-white text-stone-600 border border-warmborder hover:bg-ivory shrink-0 transition cursor-pointer">
+        Week 1 · Days 1–3
+      </button>
+      <button type="button" data-week-filter="Week 2" class="px-3 py-1.5 rounded-full text-xs font-bold bg-white text-stone-600 border border-warmborder hover:bg-ivory shrink-0 transition cursor-pointer">
+        Week 2 · Days 4–6
+      </button>
+      <button type="button" data-week-filter="Week 3" class="px-3 py-1.5 rounded-full text-xs font-bold bg-white text-stone-600 border border-warmborder hover:bg-ivory shrink-0 transition cursor-pointer">
+        Week 3 · Days 7–9
+      </button>
+      <button type="button" data-week-filter="Week 4" class="px-3 py-1.5 rounded-full text-xs font-bold bg-white text-stone-600 border border-warmborder hover:bg-ivory shrink-0 transition cursor-pointer">
+        Week 4 · Days 10–12
+      </button>
+      <button type="button" data-week-filter="Week 5" class="px-3 py-1.5 rounded-full text-xs font-bold bg-white text-stone-600 border border-warmborder hover:bg-ivory shrink-0 transition cursor-pointer">
+        Week 5 · Days 13–15
+      </button>
     </div>
 
     <!-- Top Segmented Tab Bar: Active (N) vs. Completed (N) -->
@@ -278,6 +300,162 @@
                 class="w-full rounded-xl border border-warmborder bg-white focus:outline-none focus:ring-2 focus:ring-terracotta/30 px-3 py-2 text-[11px] font-mono text-charcoal"
               />
             </div>
+
+            <div>
+              <label for="overrideUrlDay4" class="block text-[11px] font-bold text-stone-600 mb-0.5">
+                Day 4 (Tue, Dec 8) URL
+              </label>
+              <input
+                id="overrideUrlDay4"
+                type="url"
+                data-url-override="day4-week2"
+                placeholder="https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/8Dec-Day4-Week2.png"
+                class="w-full rounded-xl border border-warmborder bg-white focus:outline-none focus:ring-2 focus:ring-terracotta/30 px-3 py-2 text-[11px] font-mono text-charcoal"
+              />
+            </div>
+
+            <div>
+              <label for="overrideUrlDay5" class="block text-[11px] font-bold text-stone-600 mb-0.5">
+                Day 5 (Wed, Dec 9) URL
+              </label>
+              <input
+                id="overrideUrlDay5"
+                type="url"
+                data-url-override="day5-week2"
+                placeholder="https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/9Dec-Day5-Week2.png"
+                class="w-full rounded-xl border border-warmborder bg-white focus:outline-none focus:ring-2 focus:ring-terracotta/30 px-3 py-2 text-[11px] font-mono text-charcoal"
+              />
+            </div>
+
+            <div>
+              <label for="overrideUrlDay6" class="block text-[11px] font-bold text-stone-600 mb-0.5">
+                Day 6 (Thu, Dec 10) URL
+              </label>
+              <input
+                id="overrideUrlDay6"
+                type="url"
+                data-url-override="day6-week2"
+                placeholder="https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/10Dec-Day6-Week2.png"
+                class="w-full rounded-xl border border-warmborder bg-white focus:outline-none focus:ring-2 focus:ring-terracotta/30 px-3 py-2 text-[11px] font-mono text-charcoal"
+              />
+            </div>
+
+            <div>
+              <label for="overrideUrlDay7" class="block text-[11px] font-bold text-stone-600 mb-0.5">
+                Day 7 (Tue, Dec 15) URL
+              </label>
+              <input
+                id="overrideUrlDay7"
+                type="url"
+                data-url-override="day7-week3"
+                placeholder="https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/15Dec-Day7-Week3.png"
+                class="w-full rounded-xl border border-warmborder bg-white focus:outline-none focus:ring-2 focus:ring-terracotta/30 px-3 py-2 text-[11px] font-mono text-charcoal"
+              />
+            </div>
+
+            <div>
+              <label for="overrideUrlDay8" class="block text-[11px] font-bold text-stone-600 mb-0.5">
+                Day 8 (Wed, Dec 16) URL
+              </label>
+              <input
+                id="overrideUrlDay8"
+                type="url"
+                data-url-override="day8-week3"
+                placeholder="https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/16Dec-Day8-Week3.png"
+                class="w-full rounded-xl border border-warmborder bg-white focus:outline-none focus:ring-2 focus:ring-terracotta/30 px-3 py-2 text-[11px] font-mono text-charcoal"
+              />
+            </div>
+
+            <div>
+              <label for="overrideUrlDay9" class="block text-[11px] font-bold text-stone-600 mb-0.5">
+                Day 9 (Thu, Dec 17) URL
+              </label>
+              <input
+                id="overrideUrlDay9"
+                type="url"
+                data-url-override="day9-week3"
+                placeholder="https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/17Dec-Day9-Week3.png"
+                class="w-full rounded-xl border border-warmborder bg-white focus:outline-none focus:ring-2 focus:ring-terracotta/30 px-3 py-2 text-[11px] font-mono text-charcoal"
+              />
+            </div>
+
+            <div>
+              <label for="overrideUrlDay10" class="block text-[11px] font-bold text-stone-600 mb-0.5">
+                Day 10 (Tue, Dec 22) URL
+              </label>
+              <input
+                id="overrideUrlDay10"
+                type="url"
+                data-url-override="day10-week4"
+                placeholder="https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/22Dec-Day10-Week4.png"
+                class="w-full rounded-xl border border-warmborder bg-white focus:outline-none focus:ring-2 focus:ring-terracotta/30 px-3 py-2 text-[11px] font-mono text-charcoal"
+              />
+            </div>
+
+            <div>
+              <label for="overrideUrlDay11" class="block text-[11px] font-bold text-stone-600 mb-0.5">
+                Day 11 (Wed, Dec 23) URL
+              </label>
+              <input
+                id="overrideUrlDay11"
+                type="url"
+                data-url-override="day11-week4"
+                placeholder="https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/23Dec-Day11-Week4.png"
+                class="w-full rounded-xl border border-warmborder bg-white focus:outline-none focus:ring-2 focus:ring-terracotta/30 px-3 py-2 text-[11px] font-mono text-charcoal"
+              />
+            </div>
+
+            <div>
+              <label for="overrideUrlDay12" class="block text-[11px] font-bold text-stone-600 mb-0.5">
+                Day 12 (Thu, Dec 24) URL
+              </label>
+              <input
+                id="overrideUrlDay12"
+                type="url"
+                data-url-override="day12-week4"
+                placeholder="https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/24Dec-Day12-Week4.png"
+                class="w-full rounded-xl border border-warmborder bg-white focus:outline-none focus:ring-2 focus:ring-terracotta/30 px-3 py-2 text-[11px] font-mono text-charcoal"
+              />
+            </div>
+
+            <div>
+              <label for="overrideUrlDay13" class="block text-[11px] font-bold text-stone-600 mb-0.5">
+                Day 13 (Tue, Dec 29) URL
+              </label>
+              <input
+                id="overrideUrlDay13"
+                type="url"
+                data-url-override="day13-week5"
+                placeholder="https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/29Dec-Day13-Week5.png"
+                class="w-full rounded-xl border border-warmborder bg-white focus:outline-none focus:ring-2 focus:ring-terracotta/30 px-3 py-2 text-[11px] font-mono text-charcoal"
+              />
+            </div>
+
+            <div>
+              <label for="overrideUrlDay14" class="block text-[11px] font-bold text-stone-600 mb-0.5">
+                Day 14 (Wed, Dec 30) URL
+              </label>
+              <input
+                id="overrideUrlDay14"
+                type="url"
+                data-url-override="day14-week5"
+                placeholder="https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/30Dec-Day14-Week5.png"
+                class="w-full rounded-xl border border-warmborder bg-white focus:outline-none focus:ring-2 focus:ring-terracotta/30 px-3 py-2 text-[11px] font-mono text-charcoal"
+              />
+            </div>
+
+            <div>
+              <label for="overrideUrlDay15" class="block text-[11px] font-bold text-stone-600 mb-0.5">
+                Day 15 (Thu, Dec 31) URL
+              </label>
+              <input
+                id="overrideUrlDay15"
+                type="url"
+                data-url-override="day15-week5"
+                placeholder="https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/31Dec-Day15-Week5.png"
+                class="w-full rounded-xl border border-warmborder bg-white focus:outline-none focus:ring-2 focus:ring-terracotta/30 px-3 py-2 text-[11px] font-mono text-charcoal"
+              />
+            </div>
           </div>
         </div>
 
@@ -300,10 +478,10 @@
       <!-- Week 1 Progress Management -->
       <div class="rounded-2xl border border-warmborder bg-white p-4 space-y-2.5">
         <h3 class="text-xs font-extrabold uppercase tracking-wider text-stone-500">
-          Week 1 Progress Controls
+          Challenge Progress Controls
         </h3>
         <p class="text-xs text-stone-600 leading-relaxed">
-          Need to start Week 1 fresh or re-test all 3 buttons? Reset all days back to the <strong>Active</strong> tab or restore default captions.
+          Need to start fresh or re-test all buttons? Reset all days back to the <strong>Active</strong> tab or restore default captions.
         </p>
         <div class="flex flex-col sm:flex-row gap-2 pt-1">
           <button
@@ -327,10 +505,10 @@
 
   <script>
     // =========================================================================
-    // 1. PREDEFINED WEEK 1 DATA & STORAGE KEYS
+    // 1. PREDEFINED WEEKS 1–5 DATA & STORAGE KEYS
     // =========================================================================
     const STORAGE_KEYS = {
-      CONFIG: 'varnam_wa_week1_config_v2',
+      CONFIG: 'varnam_wa_week1_config_v4',
       COMPLETED: 'varnam_wa_week1_completed_v1',
       CAPTIONS: 'varnam_wa_week1_captions_v1'
     };
@@ -342,17 +520,30 @@
       customUrls: {
         'day1-week1': 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/1Dec-Day1-Week1.png',
         'day2-week1': 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/2Dec-Day2-Week1.png',
-        'day3-week1': 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/3Dec-Day3-Week1.png'
+        'day3-week1': 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/3Dec-Day3-Week1.png',
+        'day4-week2': 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/8Dec-Day4-Week2.png',
+        'day5-week2': 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/9Dec-Day5-Week2.png',
+        'day6-week2': 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/10Dec-Day6-Week2.png',
+        'day7-week3': 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/15Dec-Day7-Week3.png',
+        'day8-week3': 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/16Dec-Day8-Week3.png',
+        'day9-week3': 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/17Dec-Day9-Week3.png',
+        'day10-week4': 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/22Dec-Day10-Week4.png',
+        'day11-week4': 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/23Dec-Day11-Week4.png',
+        'day12-week4': 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/24Dec-Day12-Week4.png',
+        'day13-week5': 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/29Dec-Day13-Week5.png',
+        'day14-week5': 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/30Dec-Day14-Week5.png',
+        'day15-week5': 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/31Dec-Day15-Week5.png'
       }
     };
 
-    const WEEK1_ITEMS = [
+    const CHALLENGE_ITEMS = [
       {
         id: 'day1-week1',
-        dayBadge: 'Day 1 · Tue, Dec 1',
+        weekGroup: 'Week 1',
+        dayBadge: 'Week 1 · Day 1 · Dec 1',
         filename: '1Dec-Day1-Week1.png',
         defaultRawUrl: 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/1Dec-Day1-Week1.png',
-        title: 'Day 1 · Tue, Dec 1 — Week 1 Activity #1',
+        title: 'Day 1 · Dec 1 — Week 1 Activity #1',
         subtitle: 'Drawing & Colouring Kickoff',
         windowNote: 'Post at 10:00 AM · Submissions 6:00 PM – 8:30 PM',
         defaultCaption:
@@ -367,14 +558,15 @@ Welcome to Activity #1 of our Drawing & Colouring week! Check today's poster and
       },
       {
         id: 'day2-week1',
-        dayBadge: 'Day 2 · Thu, Dec 3',
+        weekGroup: 'Week 1',
+        dayBadge: 'Week 1 · Day 2 · Dec 2',
         filename: '2Dec-Day2-Week1.png',
         defaultRawUrl: 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/2Dec-Day2-Week1.png',
-        title: 'Day 2 · Thu, Dec 3 — Week 1 Activity #2',
+        title: 'Day 2 · Dec 2 — Week 1 Activity #2',
         subtitle: 'Shapes, Lines & Colour Control',
         windowNote: 'Post at 10:00 AM · Submissions 6:00 PM – 8:30 PM',
         defaultCaption:
-`🖌️ *Varnam December Art Challenge — Week 1 | Day 2 (Dec 3)* 🌟
+`🖌️ *Varnam December Art Challenge — Week 1 | Day 2 (Dec 2)* 🌟
 
 Ready for Activity #2! Today's task focuses on neat outlines, observation, and smooth colouring control — no rush, just steady creativity.
 
@@ -385,18 +577,279 @@ Ready for Activity #2! Today's task focuses on neat outlines, observation, and s
       },
       {
         id: 'day3-week1',
-        dayBadge: 'Day 3 · Sat, Dec 5',
+        weekGroup: 'Week 1',
+        dayBadge: 'Week 1 · Day 3 · Dec 3',
         filename: '3Dec-Day3-Week1.png',
         defaultRawUrl: 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/3Dec-Day3-Week1.png',
-        title: 'Day 3 · Sat, Dec 5 — Week 1 Activity #3',
+        title: 'Day 3 · Dec 3 — Week 1 Activity #3',
         subtitle: 'Creative Drawing & Colouring Finale',
         windowNote: 'Post at 10:00 AM · Submissions 6:00 PM – 8:30 PM',
         defaultCaption:
-`🌈 *Varnam December Art Challenge — Week 1 | Day 3 (Dec 5)* 🎉
+`🌈 *Varnam December Art Challenge — Week 1 | Day 3 (Dec 3)* 🎉
 
-Happy Saturday! Here is Activity #3 — our Week 1 Drawing & Colouring finale. Let your child combine everything they practiced this week and make it colourful!
+Here is Activity #3 — our Week 1 Drawing & Colouring finale! Let your child combine everything they practiced this week and make it colourful.
 
 📸 *Submission Window:* *6:00 PM to 8:30 PM* tonight — share your child's artwork with their *Name & Age*.
+
+📍 Varnam Academy of Arts (Kundrathur & Madhanandhapuram)`
+      },
+      {
+        id: 'day4-week2',
+        weekGroup: 'Week 2',
+        dayBadge: 'Week 2 · Day 4 · Dec 8',
+        filename: '8Dec-Day4-Week2.png',
+        defaultRawUrl: 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/8Dec-Day4-Week2.png',
+        title: 'Day 4 · Dec 8 — Drawing with Painting',
+        subtitle: '4-Stage House Artwork: Draw → Outline → Colour → Paint',
+        windowNote: 'Post at 10:00 AM · Submissions 6:00 PM – 8:30 PM',
+        defaultCaption:
+`🏡 *Varnam December Art Challenge — Week 2 | Day 4 (Dec 8)* 🎨
+
+Welcome to Week 2: *From Drawing to Painting!* Follow the 4 simple steps on today's poster to bring a bright house scene to life:
+1️⃣ *Draw* the house & bushes lightly with pencil
+2️⃣ *Outline* cleanly with black sketch/marker
+3️⃣ *Colour* using crayons or colour pencils
+4️⃣ *Paint* with poster or water colours for a rich finish!
+
+📸 *Submission Window:* *6:00 PM to 8:30 PM* today — share your child's painted artwork with their *Name & Age*.
+
+📍 Varnam Academy of Arts (Kundrathur & Madhanandhapuram)`
+      },
+      {
+        id: 'day5-week2',
+        weekGroup: 'Week 2',
+        dayBadge: 'Week 2 · Day 5 · Dec 9',
+        filename: '9Dec-Day5-Week2.png',
+        defaultRawUrl: 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/9Dec-Day5-Week2.png',
+        title: 'Day 5 · Dec 9 — Step-by-Step Butterfly Painting',
+        subtitle: '4-Step Easy Sketching + Vibrant Final Painting',
+        windowNote: 'Post at 10:00 AM · Submissions 6:00 PM – 8:30 PM',
+        defaultCaption:
+`🦋 *Varnam December Art Challenge — Week 2 | Day 5 (Dec 9)* ✨
+
+Today's task is *Drawing Step by Step with Painting Final!* Help your child draw a cheerful butterfly in 4 easy steps:
+1️⃣ Draw the head & oval body
+2️⃣ Add four big symmetrical wings
+3️⃣ Add curly antennae & wing patterns
+4️⃣ Outline neatly, erase extra pencil lines & *Paint It!*
+
+📸 *Submission Window:* *6:00 PM to 8:30 PM* today — post your child's colourful butterfly with their *Name & Age*!
+
+📍 Varnam Academy of Arts (Kundrathur & Madhanandhapuram)`
+      },
+      {
+        id: 'day6-week2',
+        weekGroup: 'Week 2',
+        dayBadge: 'Week 2 · Day 6 · Dec 10',
+        filename: '10Dec-Day6-Week2.png',
+        defaultRawUrl: 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/10Dec-Day6-Week2.png',
+        title: 'Day 6 · Dec 10 — Draw & Paint a Colourful Picture',
+        subtitle: 'Choice Challenge: Garden Butterfly, Sailboat, or Sunset Beach',
+        windowNote: 'Post at 10:00 AM · Submissions 6:00 PM – 8:30 PM',
+        defaultCaption:
+`🌅 *Varnam December Art Challenge — Week 2 | Day 6 (Dec 10)* 🖌️
+
+Time for our Week 2 Choice Challenge — *Draw and Paint a Colourful Picture!* Let your child pick *any one* subject from today's poster:
+🦋 Garden Butterfly & Flowers
+⛵ Sailboat on Blue Waves
+🌴 Tropical Sunset by the Sea
+
+Draw it neatly and paint it beautifully with your favourite colours!
+📸 *Submission Window:* *6:00 PM to 8:30 PM* today — share your child's painting with their *Name & Age*.
+
+📍 Varnam Academy of Arts (Kundrathur & Madhanandhapuram)`
+      },
+      {
+        id: 'day7-week3',
+        weekGroup: 'Week 3',
+        dayBadge: 'Week 3 · Day 7 · Dec 15',
+        filename: '15Dec-Day7-Week3.png',
+        defaultRawUrl: 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/15Dec-Day7-Week3.png',
+        title: 'Day 7 · Dec 15 — Art Fun Quiz (Part 1)',
+        subtitle: '4 Visual Questions: Colours, Sketching Tools & Indian Art Forms',
+        windowNote: 'Post at 10:00 AM · Reply with Answers 6:00 PM – 8:30 PM',
+        defaultCaption:
+`🧠 *Varnam December Art Challenge — Week 3 | Day 7 (Dec 15)* 🎨
+
+It's *Art Fun Quiz* day! Test your child's art knowledge with the 4 visual questions on today's poster:
+*Q1:* Which of these is a primary colour? (A / B / C)
+*Q2:* Which material is used for sketching? (A / B / C)
+*Q3:* Which art form uses dots to create a design? (A / B / C)
+*Q4:* Which is a warm colour? (A / B / C)
+
+💬 *Reply Window:* *6:00 PM to 8:30 PM* today — drop your child's *Name, Age & Answers (Q1–Q4)* in the group!
+
+📍 Varnam Academy of Arts (Kundrathur & Madhanandhapuram)`
+      },
+      {
+        id: 'day8-week3',
+        weekGroup: 'Week 3',
+        dayBadge: 'Week 3 · Day 8 · Dec 16',
+        filename: '16Dec-Day8-Week3.png',
+        defaultRawUrl: 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/16Dec-Day8-Week3.png',
+        title: 'Day 8 · Dec 16 — Art Fun Quiz: Match – Choose – Think!',
+        subtitle: '5 Brain-Teaser Questions: Art Forms, Materials & Colour Mixing',
+        windowNote: 'Post at 10:00 AM · Reply with Answers 6:00 PM – 8:30 PM',
+        defaultCaption:
+`🔍 *Varnam December Art Challenge — Week 3 | Day 8 (Dec 16)* ✨
+
+Ready for Round 2 of our *Art Fun Quiz — Match – Choose – Think!* Let's see who scores 5/5 today:
+1️⃣ *Match the Art Form!* (Warli, Tanjore & Madhubani)
+2️⃣ *Guess the Art Material!* (Thick, textured paintings)
+3️⃣ *Find the Odd One Out!*
+4️⃣ *Mix & Guess!* (Yellow + Blue = ?)
+5️⃣ *Secondary Colour!* (Red + Yellow = ?)
+
+💬 *Reply Window:* *6:00 PM to 8:30 PM* today — post your child's *Name, Age & Answers (1–5)*!
+
+📍 Varnam Academy of Arts (Kundrathur & Madhanandhapuram)`
+      },
+      {
+        id: 'day9-week3',
+        weekGroup: 'Week 3',
+        dayBadge: 'Week 3 · Day 9 · Dec 17',
+        filename: '17Dec-Day9-Week3.png',
+        defaultRawUrl: 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/17Dec-Day9-Week3.png',
+        title: 'Day 9 · Dec 17 — Art Fun Quiz: Art Smart Kid Finale',
+        subtitle: '5 Questions: Cool Colours, Dot Art, Textures, Mixing & Blending',
+        windowNote: 'Post at 10:00 AM · Reply with Answers 6:00 PM – 8:30 PM',
+        defaultCaption:
+`🌟 *Varnam December Art Challenge — Week 3 | Day 9 (Dec 17)* 🧠
+
+Are you an *Art Smart Kid?* Complete our Week 3 Quiz Finale by answering all 5 questions from today's poster:
+*Q1:* Which is a Cool Colour? (Red / Blue / Yellow)
+*Q2:* Which art form uses tiny dots to create a picture?
+*Q3:* Which of these is a texture? (Smooth / Rough / Veined)
+*Q4:* Which two colours make Purple?
+*Q5:* Which is an art tool for blending colours?
+
+💬 *Reply Window:* *6:00 PM to 8:30 PM* today — share your child's *Name, Age & Answers (Q1–Q5)*!
+
+📍 Varnam Academy of Arts (Kundrathur & Madhanandhapuram)`
+      },
+      {
+        id: 'day10-week4',
+        weekGroup: 'Week 4',
+        dayBadge: 'Week 4 · Day 10 · Dec 22',
+        filename: '22Dec-Day10-Week4.png',
+        defaultRawUrl: 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/22Dec-Day10-Week4.png',
+        title: 'Day 10 · Dec 22 — Creative Drawing Challenge',
+        subtitle: 'Choose Any One Topic: Tree House, Dream Vehicle, or Underwater City',
+        windowNote: 'Post at 10:00 AM · Submissions 6:00 PM – 8:30 PM',
+        defaultCaption:
+`🚀 *Varnam December Art Challenge — Week 4 | Day 10 (Dec 22)* 🎨
+
+Welcome to Week 4! Time to unlock your imagination with our *Creative Drawing Challenge!* Pick *any one* topic from today's poster (or try all three!):
+1️⃣ *A House in a Tree* 🌳
+2️⃣ *My Dream Vehicle* 🚌✨
+3️⃣ *Underwater City* 🐠🏰
+
+Draw, imagine, and colour it in your own creative style!
+📸 *Submission Window:* *6:00 PM to 8:30 PM* today — share your child's artwork with their *Name & Age*.
+
+📍 Varnam Academy of Arts (Kundrathur & Madhanandhapuram)`
+      },
+      {
+        id: 'day11-week4',
+        weekGroup: 'Week 4',
+        dayBadge: 'Week 4 · Day 11 · Dec 23',
+        filename: '23Dec-Day11-Week4.png',
+        defaultRawUrl: 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/23Dec-Day11-Week4.png',
+        title: 'Day 11 · Dec 23 — Draw & Paint a Beautiful Landscape',
+        subtitle: '5 Scenic Elements: Sky, Mountains, Trees, River & House',
+        windowNote: 'Post at 10:00 AM · Submissions 6:00 PM – 8:30 PM',
+        defaultCaption:
+`🏞️ *Varnam December Art Challenge — Week 4 | Day 11 (Dec 23)* 🖌️
+
+Today's challenge is to *Draw and Paint a Beautiful Landscape!* Make sure to include all 5 scenic elements from today's checklist:
+✅ *Sky* (Sun / Clouds)
+✅ *Mountains or Hills*
+✅ *Trees / Plants*
+✅ *Water* (River / Lake)
+✅ *A House or Hut*
+
+Create your own colourful landscape and paint it with joy!
+📸 *Submission Window:* *6:00 PM to 8:30 PM* today — post your child's landscape with their *Name & Age*.
+
+📍 Varnam Academy of Arts (Kundrathur & Madhanandhapuram)`
+      },
+      {
+        id: 'day12-week4',
+        weekGroup: 'Week 4',
+        dayBadge: 'Week 4 · Day 12 · Dec 24',
+        filename: '24Dec-Day12-Week4.png',
+        defaultRawUrl: 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/24Dec-Day12-Week4.png',
+        title: 'Day 12 · Dec 24 — Creative Work: Create Something Unique!',
+        subtitle: 'Mixed-Media Craft Challenge Using Any Material of Your Choice',
+        windowNote: 'Post at 10:00 AM · Submissions 6:00 PM – 8:30 PM',
+        defaultCaption:
+`✂️ *Varnam December Art Challenge — Week 4 | Day 12 (Dec 24)* 🌟
+
+Time for *Creative Work — Create Something Unique!* Let your child make a creative art or craft piece using *any material of their choice*—paper quilling, ice-cream sticks, torn-paper mosaic, rope/yarn holders, or paper lanterns!
+
+📸 *Submission Window:* *6:00 PM to 8:30 PM* today — share a clear photo of your child's unique creation along with their *Name & Age*!
+
+📍 Varnam Academy of Arts (Kundrathur & Madhanandhapuram)`
+      },
+      {
+        id: 'day13-week5',
+        weekGroup: 'Week 5',
+        dayBadge: 'Week 5 · Day 13 · Dec 29',
+        filename: '29Dec-Day13-Week5.png',
+        defaultRawUrl: 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/29Dec-Day13-Week5.png',
+        title: 'Day 13 · Dec 29 — Share Your Creative Work with Us!',
+        subtitle: 'Photo Showcase: Submit a Photo of Your Favourite Creation Today',
+        windowNote: 'Post at 10:00 AM · Photo Showcase 6:00 PM – 8:30 PM',
+        defaultCaption:
+`📸 *Varnam December Art Challenge — Week 5 | Day 13 (Dec 29)* 🎨
+
+Welcome to our Grand Finale Week! *"Small creations today lead to big skills tomorrow!"*
+Don't keep your child's creativity hidden in your phone gallery—every artwork they share inspires others too!
+
+🖼️ *Today's Task:* Submit a clear photo of your child's favourite artwork from this challenge between *6:00 PM and 8:30 PM* with their *Name & Age*!
+
+📍 Varnam Academy of Arts (Kundrathur & Madhanandhapuram)`
+      },
+      {
+        id: 'day14-week5',
+        weekGroup: 'Week 5',
+        dayBadge: 'Week 5 · Day 14 · Dec 30',
+        filename: '30Dec-Day14-Week5.png',
+        defaultRawUrl: 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/30Dec-Day14-Week5.png',
+        title: 'Day 14 · Dec 30 — Video Submission of Your Works!',
+        subtitle: '30–60 Sec Student Showcase Video: Show Your Work & Share Your Idea',
+        windowNote: 'Post at 10:00 AM · Video Submissions 6:00 PM – 8:30 PM',
+        defaultCaption:
+`🎬 *Varnam December Art Challenge — Week 5 | Day 14 (Dec 30)* ✨
+
+*"Your Voice + Your Art = A Wonderful Inspiration!"*
+Today is *Video Submission Day!* Record a short *30–60 second video* of your child:
+✅ Showing their completed artwork
+✅ Telling us their idea or what they enjoyed most while creating it!
+
+🎥 *Submission Window:* *6:00 PM to 8:30 PM* tonight — post your child's short video along with their *Name & Age*!
+
+📍 Varnam Academy of Arts (Kundrathur & Madhanandhapuram)`
+      },
+      {
+        id: 'day15-week5',
+        weekGroup: 'Week 5',
+        dayBadge: 'Week 5 · Day 15 · Dec 31',
+        filename: '31Dec-Day15-Week5.png',
+        defaultRawUrl: 'https://raw.githubusercontent.com/varnamacademyofarts/varnam-whatsapp-assets/main/31Dec-Day15-Week5.png',
+        title: 'Day 15 · Dec 31 — My Art Portfolio & Welcome 2027!',
+        subtitle: 'Challenge Finale: Portfolio Reflection & New Year 2027 Wishes',
+        windowNote: 'Post at 10:00 AM · Finale Showcase 6:00 PM – 8:30 PM',
+        defaultCaption:
+`🎆 *Varnam December Art Challenge — Week 5 | Day 15 (Dec 31)* 🎨✨
+
+Congratulations on completing *My Art Portfolio — A Creative Journey!*
+Celebrate the final day of 2026 by sharing a collage or photo of your child's favourite artworks along with:
+👤 *Name & Age*
+❤️ *My Experience* (1 line on what they loved learning)
+🤝 *Thanks Giving*
+
+🌟 *Let's Welcome 2027 with Great Creativity!* Wishing all our young artists and parents a colourful, joyful New Year ahead!
 
 📍 Varnam Academy of Arts (Kundrathur & Madhanandhapuram)`
       }
@@ -487,6 +940,7 @@ Happy Saturday! Here is Activity #3 — our Week 1 Drawing & Colouring finale. L
 
     // UI transient state
     let currentTab = 'active'; // 'active' | 'completed'
+    let selectedWeekFilter = 'ALL'; // 'ALL' | 'Week 1' | 'Week 2' | 'Week 3' | 'Week 4' | 'Week 5'
     let expandedCaptionIds = new Set(); // tracks cards with open caption editor
 
     // =========================================================================
@@ -503,7 +957,7 @@ Happy Saturday! Here is Activity #3 — our Week 1 Drawing & Colouring finale. L
 
     function getRawImageUrl(itemOrFilename) {
       const item = typeof itemOrFilename === 'string'
-        ? WEEK1_ITEMS.find((x) => x.filename === itemOrFilename)
+        ? CHALLENGE_ITEMS.find((x) => x.filename === itemOrFilename)
         : itemOrFilename;
 
       const filename = item ? item.filename : String(itemOrFilename || '');
@@ -568,7 +1022,7 @@ Happy Saturday! Here is Activity #3 — our Week 1 Drawing & Colouring finale. L
     function moveItemBackToActive(itemId) {
       delete completedMap[itemId];
       saveToStorage(STORAGE_KEYS.COMPLETED, completedMap);
-      const item = WEEK1_ITEMS.find((x) => x.id === itemId);
+      const item = CHALLENGE_ITEMS.find((x) => x.id === itemId);
       setBannerStatus(
         `Moved <strong>${escapeHtml(item ? item.title : itemId)}</strong> back to <strong>Active</strong> so you can re-send anytime.`,
         'info'
@@ -852,12 +1306,25 @@ Happy Saturday! Here is Activity #3 — our Week 1 Drawing & Colouring finale. L
     }
 
     function renderApp() {
-      const activeItems = WEEK1_ITEMS.filter((item) => !completedMap[item.id]);
-      const completedItems = WEEK1_ITEMS.filter((item) => Boolean(completedMap[item.id]));
+      const weekFilteredItems = selectedWeekFilter === 'ALL'
+        ? CHALLENGE_ITEMS
+        : CHALLENGE_ITEMS.filter((item) => item.weekGroup === selectedWeekFilter);
+
+      const activeItems = weekFilteredItems.filter((item) => !completedMap[item.id]);
+      const completedItems = weekFilteredItems.filter((item) => Boolean(completedMap[item.id]));
 
       // Update repository pill
       const repoPill = document.getElementById('repoStatusPill');
       repoPill.textContent = `${CONFIG.githubUser}/${CONFIG.repoName}`;
+
+      // Update week filter button styles
+      document.querySelectorAll('[data-week-filter]').forEach((btn) => {
+        const weekVal = btn.getAttribute('data-week-filter');
+        const isSelected = weekVal === selectedWeekFilter;
+        btn.className = isSelected
+          ? 'px-3 py-1.5 rounded-full text-xs font-bold bg-charcoal text-white shrink-0 transition cursor-pointer'
+          : 'px-3 py-1.5 rounded-full text-xs font-bold bg-white text-stone-600 border border-warmborder hover:bg-ivory shrink-0 transition cursor-pointer';
+      });
 
       // Update tab button styles & counters
       const tabActiveBtn = document.getElementById('tabActiveBtn');
@@ -890,16 +1357,17 @@ Happy Saturday! Here is Activity #3 — our Week 1 Drawing & Colouring finale. L
 
       if (currentTab === 'active') {
         if (activeItems.length === 0) {
+          const scopeLabel = selectedWeekFilter === 'ALL' ? 'all 15 activities' : `${selectedWeekFilter} activities`;
           cardsList.innerHTML = `
             <div class="bg-white rounded-2xl border border-marigoldSoft p-6 sm:p-8 text-center space-y-3 shadow-sm">
               <div class="w-14 h-14 mx-auto rounded-2xl bg-marigoldCream border border-marigoldSoft flex items-center justify-center text-2xl">
                 🎉
               </div>
               <h2 class="text-lg font-extrabold text-charcoal">
-                All 3 Week 1 activities completed! 🎉
+                Completed ${escapeHtml(scopeLabel)}! 🎉
               </h2>
               <p class="text-xs sm:text-sm text-stone-600 max-w-md mx-auto leading-relaxed">
-                Great job! Day 1, Day 2, and Day 3 of <strong>Week 1: Drawing &amp; Colouring</strong> have all been shared and moved to the <strong>Completed</strong> tab.
+                Great job! Every activity in this view has been shared and moved to the <strong>Completed</strong> tab.
               </p>
               <div class="pt-2 flex flex-wrap items-center justify-center gap-2.5">
                 <button
@@ -914,7 +1382,7 @@ Happy Saturday! Here is Activity #3 — our Week 1 Drawing & Colouring finale. L
                   type="button"
                   class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-ivory hover:bg-stone-200/70 text-charcoal border border-warmborder transition cursor-pointer"
                 >
-                  Reset Week 1
+                  Reset All Progress
                 </button>
               </div>
             </div>
@@ -927,7 +1395,7 @@ Happy Saturday! Here is Activity #3 — our Week 1 Drawing & Colouring finale. L
           document.getElementById('resetAllEmptyBtn')?.addEventListener('click', () => {
             completedMap = {};
             saveToStorage(STORAGE_KEYS.COMPLETED, completedMap);
-            setBannerStatus('Reset all 3 Week 1 days back to <strong>Active</strong>.', 'info');
+            setBannerStatus('Reset all 15 activities back to <strong>Active</strong>.', 'info');
             renderApp();
           });
           return;
@@ -970,7 +1438,7 @@ Happy Saturday! Here is Activity #3 — our Week 1 Drawing & Colouring finale. L
       document.querySelectorAll('[data-share-btn]').forEach((btn) => {
         btn.addEventListener('click', () => {
           const id = btn.getAttribute('data-share-btn');
-          const item = WEEK1_ITEMS.find((x) => x.id === id);
+          const item = CHALLENGE_ITEMS.find((x) => x.id === id);
           if (item) handleShareOnWhatsApp(item);
         });
       });
@@ -978,7 +1446,7 @@ Happy Saturday! Here is Activity #3 — our Week 1 Drawing & Colouring finale. L
       document.querySelectorAll('[data-copy-btn]').forEach((btn) => {
         btn.addEventListener('click', () => {
           const id = btn.getAttribute('data-copy-btn');
-          const item = WEEK1_ITEMS.find((x) => x.id === id);
+          const item = CHALLENGE_ITEMS.find((x) => x.id === id);
           if (item) handleCopyCaption(item);
         });
       });
@@ -986,7 +1454,7 @@ Happy Saturday! Here is Activity #3 — our Week 1 Drawing & Colouring finale. L
       document.querySelectorAll('[data-mark-done]').forEach((btn) => {
         btn.addEventListener('click', () => {
           const id = btn.getAttribute('data-mark-done');
-          const item = WEEK1_ITEMS.find((x) => x.id === id);
+          const item = CHALLENGE_ITEMS.find((x) => x.id === id);
           if (!item) return;
           const nowTime = new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
           markItemCompleted(item.id, `Marked done at ${nowTime}`);
@@ -1038,6 +1506,18 @@ Happy Saturday! Here is Activity #3 — our Week 1 Drawing & Colouring finale. L
     const overrideUrlDay1 = document.getElementById('overrideUrlDay1');
     const overrideUrlDay2 = document.getElementById('overrideUrlDay2');
     const overrideUrlDay3 = document.getElementById('overrideUrlDay3');
+    const overrideUrlDay4 = document.getElementById('overrideUrlDay4');
+    const overrideUrlDay5 = document.getElementById('overrideUrlDay5');
+    const overrideUrlDay6 = document.getElementById('overrideUrlDay6');
+    const overrideUrlDay7 = document.getElementById('overrideUrlDay7');
+    const overrideUrlDay8 = document.getElementById('overrideUrlDay8');
+    const overrideUrlDay9 = document.getElementById('overrideUrlDay9');
+    const overrideUrlDay10 = document.getElementById('overrideUrlDay10');
+    const overrideUrlDay11 = document.getElementById('overrideUrlDay11');
+    const overrideUrlDay12 = document.getElementById('overrideUrlDay12');
+    const overrideUrlDay13 = document.getElementById('overrideUrlDay13');
+    const overrideUrlDay14 = document.getElementById('overrideUrlDay14');
+    const overrideUrlDay15 = document.getElementById('overrideUrlDay15');
     const sampleUrlPreview = document.getElementById('sampleUrlPreview');
     const saveGithubConfigBtn = document.getElementById('saveGithubConfigBtn');
     const resetProgressBtn = document.getElementById('resetProgressBtn');
@@ -1047,9 +1527,21 @@ Happy Saturday! Here is Activity #3 — our Week 1 Drawing & Colouring finale. L
       githubUsernameInput.value = CONFIG.githubUser || 'varnamacademyofarts';
       githubRepoInput.value = CONFIG.repoName || 'varnam-whatsapp-assets';
       githubBranchInput.value = CONFIG.branch || 'main';
-      overrideUrlDay1.value = (CONFIG.customUrls && CONFIG.customUrls['day1-week1']) || WEEK1_ITEMS[0].defaultRawUrl;
-      overrideUrlDay2.value = (CONFIG.customUrls && CONFIG.customUrls['day2-week1']) || WEEK1_ITEMS[1].defaultRawUrl;
-      overrideUrlDay3.value = (CONFIG.customUrls && CONFIG.customUrls['day3-week1']) || WEEK1_ITEMS[2].defaultRawUrl;
+      overrideUrlDay1.value = (CONFIG.customUrls && CONFIG.customUrls['day1-week1']) || CHALLENGE_ITEMS[0].defaultRawUrl;
+      overrideUrlDay2.value = (CONFIG.customUrls && CONFIG.customUrls['day2-week1']) || CHALLENGE_ITEMS[1].defaultRawUrl;
+      overrideUrlDay3.value = (CONFIG.customUrls && CONFIG.customUrls['day3-week1']) || CHALLENGE_ITEMS[2].defaultRawUrl;
+      overrideUrlDay4.value = (CONFIG.customUrls && CONFIG.customUrls['day4-week2']) || CHALLENGE_ITEMS[3].defaultRawUrl;
+      overrideUrlDay5.value = (CONFIG.customUrls && CONFIG.customUrls['day5-week2']) || CHALLENGE_ITEMS[4].defaultRawUrl;
+      overrideUrlDay6.value = (CONFIG.customUrls && CONFIG.customUrls['day6-week2']) || CHALLENGE_ITEMS[5].defaultRawUrl;
+      overrideUrlDay7.value = (CONFIG.customUrls && CONFIG.customUrls['day7-week3']) || CHALLENGE_ITEMS[6].defaultRawUrl;
+      overrideUrlDay8.value = (CONFIG.customUrls && CONFIG.customUrls['day8-week3']) || CHALLENGE_ITEMS[7].defaultRawUrl;
+      overrideUrlDay9.value = (CONFIG.customUrls && CONFIG.customUrls['day9-week3']) || CHALLENGE_ITEMS[8].defaultRawUrl;
+      overrideUrlDay10.value = (CONFIG.customUrls && CONFIG.customUrls['day10-week4']) || CHALLENGE_ITEMS[9].defaultRawUrl;
+      overrideUrlDay11.value = (CONFIG.customUrls && CONFIG.customUrls['day11-week4']) || CHALLENGE_ITEMS[10].defaultRawUrl;
+      overrideUrlDay12.value = (CONFIG.customUrls && CONFIG.customUrls['day12-week4']) || CHALLENGE_ITEMS[11].defaultRawUrl;
+      overrideUrlDay13.value = (CONFIG.customUrls && CONFIG.customUrls['day13-week5']) || CHALLENGE_ITEMS[12].defaultRawUrl;
+      overrideUrlDay14.value = (CONFIG.customUrls && CONFIG.customUrls['day14-week5']) || CHALLENGE_ITEMS[13].defaultRawUrl;
+      overrideUrlDay15.value = (CONFIG.customUrls && CONFIG.customUrls['day15-week5']) || CHALLENGE_ITEMS[14].defaultRawUrl;
       updateSampleUrlPreview();
     }
 
@@ -1086,36 +1578,40 @@ Happy Saturday! Here is Activity #3 — our Week 1 Drawing & Colouring finale. L
     closeSetupBtn.addEventListener('click', closeSetupDrawer);
     drawerBackdrop.addEventListener('click', closeSetupDrawer);
 
-    githubUsernameInput.addEventListener('input', () => {
+    function syncAllOverrideInputsFromRepo() {
       const u = githubUsernameInput.value.trim() || 'varnamacademyofarts';
       const r = githubRepoInput.value.trim() || 'varnam-whatsapp-assets';
       const b = githubBranchInput.value.trim() || 'main';
       overrideUrlDay1.value = `https://raw.githubusercontent.com/${u}/${r}/${b}/1Dec-Day1-Week1.png`;
       overrideUrlDay2.value = `https://raw.githubusercontent.com/${u}/${r}/${b}/2Dec-Day2-Week1.png`;
       overrideUrlDay3.value = `https://raw.githubusercontent.com/${u}/${r}/${b}/3Dec-Day3-Week1.png`;
+      overrideUrlDay4.value = `https://raw.githubusercontent.com/${u}/${r}/${b}/8Dec-Day4-Week2.png`;
+      overrideUrlDay5.value = `https://raw.githubusercontent.com/${u}/${r}/${b}/9Dec-Day5-Week2.png`;
+      overrideUrlDay6.value = `https://raw.githubusercontent.com/${u}/${r}/${b}/10Dec-Day6-Week2.png`;
+      overrideUrlDay7.value = `https://raw.githubusercontent.com/${u}/${r}/${b}/15Dec-Day7-Week3.png`;
+      overrideUrlDay8.value = `https://raw.githubusercontent.com/${u}/${r}/${b}/16Dec-Day8-Week3.png`;
+      overrideUrlDay9.value = `https://raw.githubusercontent.com/${u}/${r}/${b}/17Dec-Day9-Week3.png`;
+      overrideUrlDay10.value = `https://raw.githubusercontent.com/${u}/${r}/${b}/22Dec-Day10-Week4.png`;
+      overrideUrlDay11.value = `https://raw.githubusercontent.com/${u}/${r}/${b}/23Dec-Day11-Week4.png`;
+      overrideUrlDay12.value = `https://raw.githubusercontent.com/${u}/${r}/${b}/24Dec-Day12-Week4.png`;
+      overrideUrlDay13.value = `https://raw.githubusercontent.com/${u}/${r}/${b}/29Dec-Day13-Week5.png`;
+      overrideUrlDay14.value = `https://raw.githubusercontent.com/${u}/${r}/${b}/30Dec-Day14-Week5.png`;
+      overrideUrlDay15.value = `https://raw.githubusercontent.com/${u}/${r}/${b}/31Dec-Day15-Week5.png`;
       updateSampleUrlPreview();
-    });
-    githubRepoInput.addEventListener('input', () => {
-      const u = githubUsernameInput.value.trim() || 'varnamacademyofarts';
-      const r = githubRepoInput.value.trim() || 'varnam-whatsapp-assets';
-      const b = githubBranchInput.value.trim() || 'main';
-      overrideUrlDay1.value = `https://raw.githubusercontent.com/${u}/${r}/${b}/1Dec-Day1-Week1.png`;
-      overrideUrlDay2.value = `https://raw.githubusercontent.com/${u}/${r}/${b}/2Dec-Day2-Week1.png`;
-      overrideUrlDay3.value = `https://raw.githubusercontent.com/${u}/${r}/${b}/3Dec-Day3-Week1.png`;
-      updateSampleUrlPreview();
-    });
-    githubBranchInput.addEventListener('input', () => {
-      const u = githubUsernameInput.value.trim() || 'varnamacademyofarts';
-      const r = githubRepoInput.value.trim() || 'varnam-whatsapp-assets';
-      const b = githubBranchInput.value.trim() || 'main';
-      overrideUrlDay1.value = `https://raw.githubusercontent.com/${u}/${r}/${b}/1Dec-Day1-Week1.png`;
-      overrideUrlDay2.value = `https://raw.githubusercontent.com/${u}/${r}/${b}/2Dec-Day2-Week1.png`;
-      overrideUrlDay3.value = `https://raw.githubusercontent.com/${u}/${r}/${b}/3Dec-Day3-Week1.png`;
-      updateSampleUrlPreview();
-    });
+    }
+
+    githubUsernameInput.addEventListener('input', syncAllOverrideInputsFromRepo);
+    githubRepoInput.addEventListener('input', syncAllOverrideInputsFromRepo);
+    githubBranchInput.addEventListener('input', syncAllOverrideInputsFromRepo);
 
     // Auto-normalize pasted github.com/.../blob/... or ?token=... URLs immediately
-    [overrideUrlDay1, overrideUrlDay2, overrideUrlDay3].forEach((inputEl) => {
+    [
+      overrideUrlDay1, overrideUrlDay2, overrideUrlDay3,
+      overrideUrlDay4, overrideUrlDay5, overrideUrlDay6,
+      overrideUrlDay7, overrideUrlDay8, overrideUrlDay9,
+      overrideUrlDay10, overrideUrlDay11, overrideUrlDay12,
+      overrideUrlDay13, overrideUrlDay14, overrideUrlDay15
+    ].forEach((inputEl) => {
       inputEl.addEventListener('change', () => {
         const cleaned = normalizeGitHubImageUrl(inputEl.value);
         if (cleaned) inputEl.value = cleaned;
@@ -1136,7 +1632,19 @@ Happy Saturday! Here is Activity #3 — our Week 1 Drawing & Colouring finale. L
         customUrls: {
           'day1-week1': normalizeGitHubImageUrl(overrideUrlDay1.value) || `https://raw.githubusercontent.com/${u}/${r}/${b}/1Dec-Day1-Week1.png`,
           'day2-week1': normalizeGitHubImageUrl(overrideUrlDay2.value) || `https://raw.githubusercontent.com/${u}/${r}/${b}/2Dec-Day2-Week1.png`,
-          'day3-week1': normalizeGitHubImageUrl(overrideUrlDay3.value) || `https://raw.githubusercontent.com/${u}/${r}/${b}/3Dec-Day3-Week1.png`
+          'day3-week1': normalizeGitHubImageUrl(overrideUrlDay3.value) || `https://raw.githubusercontent.com/${u}/${r}/${b}/3Dec-Day3-Week1.png`,
+          'day4-week2': normalizeGitHubImageUrl(overrideUrlDay4.value) || `https://raw.githubusercontent.com/${u}/${r}/${b}/8Dec-Day4-Week2.png`,
+          'day5-week2': normalizeGitHubImageUrl(overrideUrlDay5.value) || `https://raw.githubusercontent.com/${u}/${r}/${b}/9Dec-Day5-Week2.png`,
+          'day6-week2': normalizeGitHubImageUrl(overrideUrlDay6.value) || `https://raw.githubusercontent.com/${u}/${r}/${b}/10Dec-Day6-Week2.png`,
+          'day7-week3': normalizeGitHubImageUrl(overrideUrlDay7.value) || `https://raw.githubusercontent.com/${u}/${r}/${b}/15Dec-Day7-Week3.png`,
+          'day8-week3': normalizeGitHubImageUrl(overrideUrlDay8.value) || `https://raw.githubusercontent.com/${u}/${r}/${b}/16Dec-Day8-Week3.png`,
+          'day9-week3': normalizeGitHubImageUrl(overrideUrlDay9.value) || `https://raw.githubusercontent.com/${u}/${r}/${b}/17Dec-Day9-Week3.png`,
+          'day10-week4': normalizeGitHubImageUrl(overrideUrlDay10.value) || `https://raw.githubusercontent.com/${u}/${r}/${b}/22Dec-Day10-Week4.png`,
+          'day11-week4': normalizeGitHubImageUrl(overrideUrlDay11.value) || `https://raw.githubusercontent.com/${u}/${r}/${b}/23Dec-Day11-Week4.png`,
+          'day12-week4': normalizeGitHubImageUrl(overrideUrlDay12.value) || `https://raw.githubusercontent.com/${u}/${r}/${b}/24Dec-Day12-Week4.png`,
+          'day13-week5': normalizeGitHubImageUrl(overrideUrlDay13.value) || `https://raw.githubusercontent.com/${u}/${r}/${b}/29Dec-Day13-Week5.png`,
+          'day14-week5': normalizeGitHubImageUrl(overrideUrlDay14.value) || `https://raw.githubusercontent.com/${u}/${r}/${b}/30Dec-Day14-Week5.png`,
+          'day15-week5': normalizeGitHubImageUrl(overrideUrlDay15.value) || `https://raw.githubusercontent.com/${u}/${r}/${b}/31Dec-Day15-Week5.png`
         }
       };
       saveToStorage(STORAGE_KEYS.CONFIG, CONFIG);
@@ -1144,7 +1652,7 @@ Happy Saturday! Here is Activity #3 — our Week 1 Drawing & Colouring finale. L
       renderApp();
 
       setBannerStatus(
-        `Saved GitHub repository <code>${escapeHtml(CONFIG.githubUser)}/${escapeHtml(CONFIG.repoName)}</code> with clean raw URLs!`,
+        `Saved GitHub repository <code>${escapeHtml(CONFIG.githubUser)}/${escapeHtml(CONFIG.repoName)}</code> with clean raw URLs for Days 1–15!`,
         'success'
       );
     });
@@ -1155,7 +1663,7 @@ Happy Saturday! Here is Activity #3 — our Week 1 Drawing & Colouring finale. L
       currentTab = 'active';
       closeSetupDrawer();
       renderApp();
-      setBannerStatus('Moved all 3 Week 1 activities back to the <strong>Active</strong> tab.', 'info');
+      setBannerStatus('Moved all 15 activities back to the <strong>Active</strong> tab.', 'info');
     });
 
     resetCaptionsBtn.addEventListener('click', () => {
@@ -1164,7 +1672,15 @@ Happy Saturday! Here is Activity #3 — our Week 1 Drawing & Colouring finale. L
       saveToStorage(STORAGE_KEYS.CAPTIONS, customCaptions);
       closeSetupDrawer();
       renderApp();
-      setBannerStatus('Restored default Week 1 captions for Day 1, Day 2, and Day 3.', 'info');
+      setBannerStatus('Restored default captions for Days 1 through 15.', 'info');
+    });
+
+    // Week filter pill listeners
+    document.querySelectorAll('[data-week-filter]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        selectedWeekFilter = btn.getAttribute('data-week-filter') || 'ALL';
+        renderApp();
+      });
     });
 
     // Tab switching listeners
@@ -1180,7 +1696,7 @@ Happy Saturday! Here is Activity #3 — our Week 1 Drawing & Colouring finale. L
 
     // Initial Boot
     setBannerStatus(
-      `Connected to <code>${escapeHtml(CONFIG.githubUser)}/${escapeHtml(CONFIG.repoName)}</code>. Ready to share Week 1 activities!`,
+      `Connected to <code>${escapeHtml(CONFIG.githubUser)}/${escapeHtml(CONFIG.repoName)}</code>. Ready to share Weeks 1–5 (Days 1–15)!`,
       'success'
     );
     renderApp();

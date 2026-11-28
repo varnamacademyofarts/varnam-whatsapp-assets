@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Varnam Academy of Arts — WhatsApp Group Content Sender</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            terracotta: '#B44B42',
+            terracottaHover: '#963B33',
+            terracottaSoft: '#FDF3F2',
+            marigold: '#D49A2A',
+            marigoldSoft: '#E8BC5A',
+            marigoldCream: '#FEF9EC',
+            ivory: '#FAF8F5',
+            warmborder: '#E8E2DA',
+            charcoal: '#262322',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #FAF8F5;
+      color: #262322;
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .drawer-backdrop {
+      transition: opacity 0.22s ease;
+    }
+    .drawer-panel {
+      transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .custom-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: #DFD7CC;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-ivory text-charcoal antialiased">
+  <!-- Sticky Top Brand & GitHub Setup Header -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-warmborder">
+    <div class="max-w-2xl mx-auto px-4 py-3.5 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <!-- Brand Monogram Emblem -->
+        <div class="w-10 h-10 rounded-xl bg-terracotta text-white flex items-center justify-center shrink-0 shadow-sm border border-marigoldSoft/40">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+            <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+            <path d="M2 2l7.586 7.586"></path>
+            <circle cx="11" cy="11" r="2"></circle>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-terracotta truncate">
+            December Art Challenge 2026 · Week 1
+          </p>
+          <h1 class="text-base sm:text-lg font-extrabold text-charcoal truncate">
+            Varnam Academy of Arts
+          </h1>
+        </div>
+      </div>
+
+      <!-- GitHub Setup Drawer Trigger -->
+      <button
+        id="openSetupBtn"
+        type="button"
+        class="px-3.5 py-2 rounded-xl text-xs font-bold bg-marigoldCream hover:bg-amber-100 text-amber-950 border border-marigoldSoft flex items-center gap-1.5 shrink-0 transition cursor-pointer"
+      >
+        <svg class="w-3.5 h-3.5 text-amber-900" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="3"></circle>
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+        </svg>
+        <span>GitHub Setup</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Mobile-First Container -->
+  <main class="max-w-2xl mx-auto px-4 py-5 space-y-4">
+
+    <!-- Week 1 Context & Repo Pill Banner -->
+    <section class="bg-white rounded-2xl border border-warmborder p-4 border-l-4 border-l-terracotta space-y-2">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-marigoldCream text-amber-950 border border-marigoldSoft">
+          Week 1: Drawing &amp; Colouring
+        </span>
+        <span id="repoStatusPill" class="text-[11px] font-mono text-stone-500 truncate max-w-full">
+          varnam-whatsapp-assets
+        </span>
+      </div>
+      <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+        Tap <strong class="text-charcoal">Share on WhatsApp</strong> to bundle the GitHub poster image and caption—once shared, that day automatically moves to <strong class="text-charcoal">Completed</strong>.
+      </p>
+    </section>
+
+    <!-- Live Feedback Status Bar -->
+    <div
+      id="statusBanner"
+      role="status"
+      aria-live="polite"
+      class="rounded-2xl border border-marigoldSoft bg-marigoldCream px-4 py-3 text-xs sm:text-sm text-charcoal flex items-start gap-2.5"
+    >
+      <span class="mt-1 w-2.5 h-2.5 rounded-full bg-marigold shrink-0"></span>
+      <div class="leading-relaxed min-w-0 flex-1">
+        Ready for <strong>Week 1</strong> (Dec 1, Dec 3 &amp; Dec 5). Set your GitHub username in <strong>GitHub Setup</strong> to load live images from <code>varnam-whatsapp-assets</code>.
+      </div>
+    </div>
+
+    <!-- Top Segmented Tab Bar: Active (N) vs. Completed (N) -->
+    <nav aria-label="Activity Status Tabs" class="bg-white p-1.5 rounded-2xl border border-warmborder grid grid-cols-2 gap-1.5 shadow-sm">
+      <button
+        id="tabActiveBtn"
+        type="button"
+        role="tab"
+        aria-selected="true"
+        class="py-2.5 px-3 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-2 bg-terracotta text-white shadow-sm cursor-pointer"
+      >
+        <span>Active</span>
+        <span id="activeCountBadge" class="px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-white/20 text-white">
+          3
+        </span>
+      </button>
+
+      <button
+        id="tabCompletedBtn"
+        type="button"
+        role="tab"
+        aria-selected="false"
+        class="py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-2 text-stone-600 hover:bg-ivory cursor-pointer"
+      >
+        <span>Completed</span>
+        <span id="completedCountBadge" class="px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-stone-200/80 text-charcoal">
+          0
+        </span>
+      </button>
+    </nav>
+
+    <!-- Cards Container -->
+    <section id="cardsList" aria-label="Week 1 Activities" class="space-y-4 pb-8"></section>
+  </main>
+
+  <!-- GitHub Setup & CONFIG Slide-Over Drawer -->
+  <div
+    id="drawerBackdrop"
+    class="fixed inset-0 z-40 bg-charcoal/45 hidden opacity-0 drawer-backdrop"
+    aria-hidden="true"
+  ></div>
+  <aside
+    id="setupDrawer"
+    aria-label="GitHub Repository Configuration"
+    class="fixed top-0 right-0 bottom-0 z-50 w-full max-w-md bg-white border-l border-warmborder shadow-2xl translate-x-full drawer-panel flex flex-col"
+  >
+    <div class="px-4 py-3.5 border-b border-warmborder bg-ivory flex items-center justify-between gap-2">
+      <div>
+        <p class="text-[11px] font-bold uppercase tracking-wider text-terracotta">varnam-whatsapp-assets</p>
+        <h2 class="text-base font-extrabold text-charcoal">GitHub Setup &amp; CONFIG</h2>
+      </div>
+      <button
+        id="closeSetupBtn"
+        type="button"
+        aria-label="Close GitHub Setup"
+        class="w-9 h-9 rounded-xl bg-white border border-warmborder text-charcoal font-bold flex items-center justify-center hover:bg-stone-100 transition cursor-pointer"
+      >
+        ✕
+      </button>
+    </div>
+
+    <div class="flex-1 overflow-y-auto custom-scroll p-4 space-y-4">
+      <!-- GitHub Repository Config -->
+      <div class="rounded-2xl border border-warmborder bg-ivory p-4 space-y-3">
+        <div>
+          <label for="githubUsernameInput" class="block text-xs font-extrabold text-charcoal mb-1">
+            GitHub Username
+          </label>
+          <input
+            id="githubUsernameInput"
+            type="text"
+            placeholder="e.g. varnamacademy"
+            class="w-full rounded-xl border border-warmborder bg-white focus:outline-none focus:ring-2 focus:ring-terracotta/30 focus:border-terracotta px-3 py-2.5 text-sm font-mono text-charcoal"
+          />
+          <p class="text-[11px] text-stone-500 mt-1">
+            Saved automatically to your browser so you only enter it once.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5">
+          <div>
+            <label for="githubRepoInput" class="block text-xs font-bold text-charcoal mb-1">
+              Repository
+            </label>
+            <input
+              id="githubRepoInput"
+              type="text"
+              value="varnam-whatsapp-assets"
+              class="w-full rounded-xl border border-warmborder bg-white focus:outline-none focus:ring-2 focus:ring-terracotta/30 px-3 py-2 text-xs font-mono text-charcoal"
+            />
+          </div>
+          <div>
+            <label for="githubBranchInput" class="block text-xs font-bold text-charcoal mb-1">
+              Branch
+            </label>
+            <input
+              id="githubBranchInput"
+              type="text"
+              value="main"
+              class="w-full rounded-xl border border-warmborder bg-white focus:outline-none focus:ring-2 focus:ring-terracotta/30 px-3 py-2 text-xs font-mono text-charcoal"
+            />
+          </div>
+        </div>
+
+        <div class="rounded-xl bg-white border border-warmborder p-2.5 text-[11px]">
+          <span class="font-bold text-stone-500 block mb-0.5">Sample Resolved URL:</span>
+          <code id="sampleUrlPreview" class="font-mono text-terracotta break-all">
+            https://raw.githubusercontent.com/&lt;YOUR-GITHUB-USERNAME&gt;/varnam-whatsapp-assets/main/1Dec-Day1-Week1.png
+          </code>
+        </div>
+
+        <button
+          id="saveGithubConfigBtn"
+          type="button"
+          class="w-full py-3 rounded-xl bg-terracotta hover:bg-terracottaHover text-white font-bold text-xs sm:text-sm shadow-sm transition cursor-pointer"
+        >
+          Save GitHub Setup
+        </button>
+      </div>
+
+      <!-- Week 1 Progress Management -->
+      <div class="rounded-2xl border border-warmborder bg-white p-4 space-y-2.5">
+        <h3 class="text-xs font-extrabold uppercase tracking-wider text-stone-500">
+          Week 1 Progress Controls
+        </h3>
+        <p class="text-xs text-stone-600 leading-relaxed">
+          Need to start Week 1 fresh or re-test all 3 buttons? Reset all days back to the <strong>Active</strong> tab or restore default captions.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-2 pt-1">
+          <button
+            id="resetProgressBtn"
+            type="button"
+            class="flex-1 py-2.5 px-3 rounded-xl text-xs font-bold bg-marigoldCream hover:bg-amber-100 text-amber-950 border border-marigoldSoft transition cursor-pointer"
+          >
+            Move All to Active
+          </button>
+          <button
+            id="resetCaptionsBtn"
+            type="button"
+            class="flex-1 py-2.5 px-3 rounded-xl text-xs font-bold bg-ivory hover:bg-stone-200/70 text-charcoal border border-warmborder transition cursor-pointer"
+          >
+            Reset Default Captions
+          </button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <script>
+    // =========================================================================
+    // 1. PREDEFINED WEEK 1 DATA & STORAGE KEYS
+    // =========================================================================
+    const STORAGE_KEYS = {
+      CONFIG: 'varnam_wa_week1_config_v1',
+      COMPLETED: 'varnam_wa_week1_completed_v1',
+      CAPTIONS: 'varnam_wa_week1_captions_v1'
+    };
+
+    const PLACEHOLDER_USER = '<YOUR-GITHUB-USERNAME>';
+
+    const DEFAULT_GITHUB_CONFIG = {
+      githubUser: PLACEHOLDER_USER,
+      repoName: 'varnam-whatsapp-assets',
+      branch: 'main'
+    };
+
+    const WEEK1_ITEMS = [
+      {
+        id: 'day1-week1',
+        dayBadge: 'Day 1 · Tue, Dec 1',
+        filename: '1Dec-Day1-Week1.png',
+        title: 'Day 1 · Tue, Dec 1 — Week 1 Activity #1',
+        subtitle: 'Drawing & Colouring Kickoff',
+        windowNote: 'Post at 10:00 AM · Submissions 6:00 PM – 8:30 PM',
+        defaultCaption:
+`🎨 *Varnam December Art Challenge — Week 1 | Day 1 (Dec 1)* ✨
+
+Welcome to Activity #1 of our Drawing & Colouring week! Check today's poster and help your child create their artwork with joy and focus.
+
+📸 *Submission Window:* Group opens from *6:00 PM to 8:30 PM* today — share your child's artwork photo/clip with their *Name & Age*!
+👩‍🏫 Our teachers will personally review and share encouraging feedback.
+
+📍 Varnam Academy of Arts (Kundrathur & Madhanandhapuram)`
+      },
+      {
+        id: 'day2-week1',
+        dayBadge: 'Day 2 · Thu, Dec 3',
+        filename: '2Dec-Day2-Week1.png',
+        title: 'Day 2 · Thu, Dec 3 — Week 1 Activity #2',
+        subtitle: 'Shapes, Lines & Colour Control',
+        windowNote: 'Post at 10:00 AM · Submissions 6:00 PM – 8:30 PM',
+        defaultCaption:
+`🖌️ *Varnam December Art Challenge — Week 1 | Day 2 (Dec 3)* 🌟
+
+Ready for Activity #2! Today's task focuses on neat outlines, observation, and smooth colouring control — no rush, just steady creativity.
+
+📸 *Submission Window:* *6:00 PM to 8:30 PM* today — post your child's completed drawing with their *Name & Age*.
+✨ Every submission gets personal teacher feedback!
+
+📍 Varnam Academy of Arts (Kundrathur & Madhanandhapuram)`
+      },
+      {
+        id: 'day3-week1',
+        dayBadge: 'Day 3 · Sat, Dec 5',
+        filename: '3Dec-Day3-Week1.png',
+        title: 'Day 3 · Sat, Dec 5 — Week 1 Activity #3',
+        subtitle: 'Creative Drawing & Colouring Finale',
+        windowNote: 'Post at 10:00 AM · Submissions 6:00 PM – 8:30 PM',
+        defaultCaption:
+`🌈 *Varnam December Art Challenge — Week 1 | Day 3 (Dec 5)* 🎉
+
+Happy Saturday! Here is Activity #3 — our Week 1 Drawing & Colouring finale. Let your child combine everything they practiced this week and make it colourful!
+
+📸 *Submission Window:* *6:00 PM to 8:30 PM* tonight — share your child's artwork with their *Name & Age*.
+
+📍 Varnam Academy of Arts (Kundrathur & Madhanandhapuram)`
+      }
+    ];
+
+    // =========================================================================
+    // 2. PERSISTENT STATE (localStorage)
+    // =========================================================================
+    function loadFromStorage(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch {
+        return fallback;
+      }
+    }
+
+    function saveToStorage(key, value) {
+      try {
+        localStorage.setItem(key, JSON.stringify(value));
+      } catch {
+        // Ignore storage quota errors in restricted frames
+      }
+    }
+
+    let CONFIG = {
+      ...DEFAULT_GITHUB_CONFIG,
+      ...loadFromStorage(STORAGE_KEYS.CONFIG, {})
+    };
+
+    // Map of { [itemId]: { completedAtLabel: string, method: string } }
+    let completedMap = loadFromStorage(STORAGE_KEYS.COMPLETED, {});
+
+    // Map of { [itemId]: string } for any user-edited captions
+    let customCaptions = loadFromStorage(STORAGE_KEYS.CAPTIONS, {});
+
+    // UI transient state
+    let currentTab = 'active'; // 'active' | 'completed'
+    let expandedCaptionIds = new Set(); // tracks cards with open caption editor
+
+    // =========================================================================
+    // 3. HELPERS
+    // =========================================================================
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function isPlaceholderUsername() {
+      const u = (CONFIG.githubUser || '').trim();
+      return !u || u === PLACEHOLDER_USER;
+    }
+
+    function getRawImageUrl(filename) {
+      const user = (CONFIG.githubUser || PLACEHOLDER_USER).trim() || PLACEHOLDER_USER;
+      const repo = (CONFIG.repoName || 'varnam-whatsapp-assets').trim() || 'varnam-whatsapp-assets';
+      const branch = (CONFIG.branch || 'main').trim() || 'main';
+      return `https://raw.githubusercontent.com/${user}/${repo}/${branch}/${filename}`;
+    }
+
+    function getCaptionForItem(item) {
+      return Object.prototype.hasOwnProperty.call(customCaptions, item.id)
+        ? customCaptions[item.id]
+        : item.defaultCaption;
+    }
+
+    function formatCompletionTimestamp() {
+      const now = new Date();
+      const timePart = now.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+      return `Sent today at ${timePart}`;
+    }
+
+    function setBannerStatus(htmlMessage, tone = 'info') {
+      const banner = document.getElementById('statusBanner');
+      const themes = {
+        info: {
+          wrap: 'rounded-2xl border border-marigoldSoft bg-marigoldCream px-4 py-3 text-xs sm:text-sm text-charcoal flex items-start gap-2.5',
+          dot: 'mt-1 w-2.5 h-2.5 rounded-full bg-marigold shrink-0'
+        },
+        success: {
+          wrap: 'rounded-2xl border border-emerald-300 bg-emerald-50 px-4 py-3 text-xs sm:text-sm text-emerald-950 flex items-start gap-2.5',
+          dot: 'mt-1 w-2.5 h-2.5 rounded-full bg-emerald-600 shrink-0'
+        },
+        warning: {
+          wrap: 'rounded-2xl border border-terracotta/30 bg-terracottaSoft px-4 py-3 text-xs sm:text-sm text-charcoal flex items-start gap-2.5',
+          dot: 'mt-1 w-2.5 h-2.5 rounded-full bg-terracotta shrink-0'
+        }
+      };
+      const chosen = themes[tone] || themes.info;
+      banner.className = chosen.wrap;
+      banner.innerHTML = `<span class="${chosen.dot}"></span><div class="leading-relaxed min-w-0 flex-1">${htmlMessage}</div>`;
+    }
+
+    // =========================================================================
+    // 4. ACTIVE <-> COMPLETED STATE TRANSITIONS
+    // =========================================================================
+    function markItemCompleted(itemId, customLabel) {
+      completedMap[itemId] = {
+        completedAtLabel: customLabel || formatCompletionTimestamp()
+      };
+      saveToStorage(STORAGE_KEYS.COMPLETED, completedMap);
+      renderApp();
+    }
+
+    function moveItemBackToActive(itemId) {
+      delete completedMap[itemId];
+      saveToStorage(STORAGE_KEYS.COMPLETED, completedMap);
+      const item = WEEK1_ITEMS.find((x) => x.id === itemId);
+      setBannerStatus(
+        `Moved <strong>${escapeHtml(item ? item.title : itemId)}</strong> back to <strong>Active</strong> so you can re-send anytime.`,
+        'info'
+      );
+      renderApp();
+    }
+
+    // =========================================================================
+    // 5. WHATSAPP WEB SHARE + FALLBACK & CLIPBOARD COPY
+    // =========================================================================
+    function openWaMeFallback(item, caption, reasonNote) {
+      const waUrl = `https://wa.me/?text=${encodeURIComponent(caption)}`;
+      let opened = false;
+      try {
+        const win = window.open(waUrl, '_blank', 'noopener,noreferrer');
+        opened = Boolean(win);
+      } catch {
+        opened = false;
+      }
+
+      // Automatically move the day to Completed upon clicking Share on WhatsApp
+      markItemCompleted(item.id, formatCompletionTimestamp());
+
+      setBannerStatus(
+        `${escapeHtml(reasonNote)} Opened <code>wa.me</code> fallback and moved <strong>${escapeHtml(item.dayBadge)}</strong> to <strong>Completed</strong>.${
+          opened ? '' : ' (If your browser blocked the popup, use <strong>Copy Caption</strong> or open directly on mobile.)'
+        }`,
+        'warning'
+      );
+    }
+
+    async function handleShareOnWhatsApp(item) {
+      const caption = getCaptionForItem(item);
+      const imageUrl = getRawImageUrl(item.filename);
+
+      if (isPlaceholderUsername()) {
+        openWaMeFallback(
+          item,
+          caption,
+          'GitHub username is not set yet (using text-only WhatsApp link).'
+        );
+        return;
+      }
+
+      try {
+        const response = await fetch(imageUrl, { mode: 'cors' });
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status} loading ${item.filename}`);
+        }
+        const blob = await response.blob();
+        const mimeType = blob.type && blob.type.startsWith('image/') ? blob.type : 'image/png';
+        const file = new File([blob], item.filename, { type: mimeType });
+
+        const canShareFiles = Boolean(
+          typeof navigator.share === 'function' &&
+          typeof navigator.canShare === 'function' &&
+          navigator.canShare({ files: [file] })
+        );
+
+        if (!canShareFiles) {
+          openWaMeFallback(
+            item,
+            caption,
+            'Browser does not support direct file sharing in this view.'
+          );
+          return;
+        }
+
+        await navigator.share({
+          title: item.title,
+          text: caption,
+          files: [file]
+        });
+
+        // Automatically move this day to Completed after share sheet triggers
+        markItemCompleted(item.id, formatCompletionTimestamp());
+
+        setBannerStatus(
+          `Shared <strong>${escapeHtml(item.filename)}</strong> + caption and moved <strong>${escapeHtml(item.dayBadge)}</strong> to <strong>Completed</strong>!`,
+          'success'
+        );
+      } catch (err) {
+        if (err && err.name === 'AbortError') {
+          setBannerStatus(
+            `Share cancelled for <strong>${escapeHtml(item.dayBadge)}</strong>. Item remains in <strong>Active</strong>.`,
+            'info'
+          );
+          return;
+        }
+
+        const reason = err && err.message
+          ? `Could not attach image directly (${err.message}).`
+          : 'Direct file share unavailable in this browser.';
+        openWaMeFallback(item, caption, reason);
+      }
+    }
+
+    async function handleCopyCaption(item) {
+      const text = getCaptionForItem(item);
+      let copied = false;
+
+      try {
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          await navigator.clipboard.writeText(text);
+          copied = true;
+        }
+      } catch {
+        copied = false;
+      }
+
+      if (!copied) {
+        try {
+          const temp = document.createElement('textarea');
+          temp.value = text;
+          temp.setAttribute('readonly', '');
+          temp.style.position = 'fixed';
+          temp.style.opacity = '0';
+          document.body.appendChild(temp);
+          temp.select();
+          copied = document.execCommand('copy');
+          document.body.removeChild(temp);
+        } catch {
+          copied = false;
+        }
+      }
+
+      const btnLabel = document.querySelector(`[data-copy-text="${item.id}"]`);
+      if (copied) {
+        if (btnLabel) {
+          btnLabel.textContent = 'Copied!';
+          setTimeout(() => {
+            btnLabel.textContent = 'Copy Caption';
+          }, 1600);
+        }
+        setBannerStatus(
+          `Copied caption for <strong>${escapeHtml(item.dayBadge)}</strong> to clipboard.`,
+          'success'
+        );
+      } else {
+        setBannerStatus(
+          `Auto-copy was blocked in this frame. Tap <strong>Edit Caption</strong> on the card to select and copy manually.`,
+          'warning'
+        );
+      }
+    }
+
+    // =========================================================================
+    // 6. RENDERING
+    // =========================================================================
+    function renderImagePreview(item) {
+      const rawUrl = getRawImageUrl(item.filename);
+      const placeholderMode = isPlaceholderUsername();
+
+      if (placeholderMode) {
+        return `
+          <div class="rounded-2xl border border-dashed border-marigoldSoft bg-gradient-to-br from-marigoldCream via-ivory to-terracottaSoft p-4 flex items-center justify-between gap-3">
+            <div class="space-y-1 min-w-0">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-white text-terracotta border border-terracotta/25">
+                GitHub Poster Asset · Ready
+              </span>
+              <p class="text-xs sm:text-sm font-extrabold text-charcoal truncate">${escapeHtml(item.filename)}</p>
+              <p class="text-[11px] text-stone-600 leading-snug">
+                Tap <strong>GitHub Setup</strong> in the top bar and enter your GitHub username to load this live image preview.
+              </p>
+            </div>
+            <div class="w-12 h-12 rounded-2xl bg-white border border-warmborder flex items-center justify-center text-terracotta shrink-0 shadow-sm">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="3" ry="3"></rect>
+                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                <polyline points="21 15 16 10 5 21"></polyline>
+              </svg>
+            </div>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="rounded-2xl border border-warmborder bg-ivory overflow-hidden">
+          <div class="relative bg-stone-100 flex items-center justify-center min-h-[160px] max-h-72 overflow-hidden">
+            <img
+              src="${escapeHtml(rawUrl)}"
+              alt="${escapeHtml(item.title)}"
+              loading="lazy"
+              class="w-full max-h-72 object-contain bg-ivory"
+              onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+            />
+            <div class="hidden p-4 text-center space-y-1">
+              <span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-terracottaSoft text-terracotta border border-terracotta/20">
+                Image Not Found Yet
+              </span>
+              <p class="text-xs font-bold text-charcoal">${escapeHtml(item.filename)}</p>
+              <p class="text-[11px] text-stone-500 max-w-xs mx-auto">
+                Verify your GitHub username and that <code>${escapeHtml(item.filename)}</code> is in <code>${escapeHtml(CONFIG.repoName)}</code>.
+              </p>
+            </div>
+          </div>
+          <div class="px-3 py-2 bg-white border-t border-warmborder flex items-center justify-between gap-2 text-[11px]">
+            <span class="font-mono text-stone-600 truncate">${escapeHtml(item.filename)}</span>
+            <a
+              href="${escapeHtml(rawUrl)}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="font-bold text-terracotta hover:underline shrink-0"
+            >
+              Open Raw ↗
+            </a>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderCard(item, isCompleted) {
+      const caption = getCaptionForItem(item);
+      const isEditing = expandedCaptionIds.has(item.id);
+      const completedMeta = completedMap[item.id];
+
+      return `
+        <article class="bg-white rounded-2xl border border-warmborder p-4 sm:p-5 shadow-sm space-y-3.5 ${isCompleted ? 'border-l-4 border-l-emerald-600' : ''}">
+          <!-- Header Row: Day Pill, Title, Subtitle & Status/Quick Action -->
+          <div class="flex items-start justify-between gap-2.5">
+            <div class="space-y-1 min-w-0">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-marigoldCream text-amber-950 border border-marigoldSoft">
+                  ${escapeHtml(item.dayBadge)}
+                </span>
+                ${isCompleted && completedMeta ? `
+                  <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-800 border border-emerald-200">
+                    ✓ ${escapeHtml(completedMeta.completedAtLabel)}
+                  </span>
+                ` : `
+                  <span class="text-[11px] font-medium text-stone-500">
+                    ${escapeHtml(item.windowNote)}
+                  </span>
+                `}
+              </div>
+              <h2 class="text-base sm:text-lg font-extrabold text-charcoal leading-snug pt-0.5">
+                ${escapeHtml(item.title)}
+              </h2>
+              <p class="text-xs font-semibold text-terracotta">
+                ${escapeHtml(item.subtitle)}
+              </p>
+            </div>
+
+            ${!isCompleted ? `
+              <button
+                type="button"
+                data-mark-done="${escapeHtml(item.id)}"
+                title="Mark this day as completed without opening WhatsApp"
+                class="px-3 py-2 rounded-xl text-xs font-bold bg-ivory hover:bg-emerald-50 text-stone-700 hover:text-emerald-800 border border-warmborder hover:border-emerald-200 shrink-0 transition cursor-pointer"
+              >
+                Mark Done
+              </button>
+            ` : `
+              <button
+                type="button"
+                data-move-active="${escapeHtml(item.id)}"
+                class="px-3 py-2 rounded-xl text-xs font-bold bg-ivory hover:bg-marigoldCream text-charcoal border border-warmborder shrink-0 transition cursor-pointer"
+              >
+                Move Back to Active
+              </button>
+            `}
+          </div>
+
+          <!-- GitHub Poster Image Preview -->
+          ${renderImagePreview(item)}
+
+          <!-- Caption Box with Collapsible Live Editor -->
+          <div class="rounded-2xl bg-ivory border border-warmborder p-3.5 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] font-extrabold uppercase tracking-wider text-stone-500">
+                WhatsApp Group Caption
+              </span>
+              <button
+                type="button"
+                data-toggle-edit="${escapeHtml(item.id)}"
+                class="text-xs font-bold text-terracotta hover:underline cursor-pointer"
+              >
+                ${isEditing ? 'Done Editing' : 'Edit Caption'}
+              </button>
+            </div>
+
+            ${isEditing ? `
+              <textarea
+                data-caption-editor="${escapeHtml(item.id)}"
+                rows="7"
+                class="w-full rounded-xl border border-terracotta/40 bg-white focus:outline-none focus:ring-2 focus:ring-terracotta/25 p-3 text-xs sm:text-sm text-charcoal leading-relaxed"
+              >${escapeHtml(caption)}</textarea>
+            ` : `
+              <pre class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-charcoal leading-relaxed">${escapeHtml(caption)}</pre>
+            `}
+          </div>
+
+          <!-- Primary Action Row: Share on WhatsApp + Copy Caption -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 pt-0.5">
+            <button
+              type="button"
+              data-share-btn="${escapeHtml(item.id)}"
+              class="flex-1 py-3.5 px-4 rounded-xl bg-terracotta hover:bg-terracottaHover active:scale-[0.99] text-white font-bold text-sm shadow-sm flex items-center justify-center gap-2 transition cursor-pointer"
+            >
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 2L11 13"></path>
+                <path d="M22 2l-7 20-4-9-9-4 20-7z"></path>
+              </svg>
+              <span>${isCompleted ? 'Share Again on WhatsApp' : 'Share on WhatsApp'}</span>
+            </button>
+
+            <button
+              type="button"
+              data-copy-btn="${escapeHtml(item.id)}"
+              class="sm:w-40 py-3.5 px-4 rounded-xl bg-marigoldCream hover:bg-amber-100 text-amber-950 border border-marigoldSoft font-bold text-sm flex items-center justify-center gap-1.5 transition cursor-pointer"
+            >
+              <span data-copy-text="${escapeHtml(item.id)}">Copy Caption</span>
+            </button>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderApp() {
+      const activeItems = WEEK1_ITEMS.filter((item) => !completedMap[item.id]);
+      const completedItems = WEEK1_ITEMS.filter((item) => Boolean(completedMap[item.id]));
+
+      // Update repository pill
+      const repoPill = document.getElementById('repoStatusPill');
+      repoPill.textContent = isPlaceholderUsername()
+        ? 'Setup GitHub Username ↗'
+        : `${CONFIG.githubUser}/${CONFIG.repoName}`;
+
+      // Update tab button styles & counters
+      const tabActiveBtn = document.getElementById('tabActiveBtn');
+      const tabCompletedBtn = document.getElementById('tabCompletedBtn');
+      const activeBadge = document.getElementById('activeCountBadge');
+      const completedBadge = document.getElementById('completedCountBadge');
+
+      activeBadge.textContent = String(activeItems.length);
+      completedBadge.textContent = String(completedItems.length);
+
+      if (currentTab === 'active') {
+        tabActiveBtn.className = 'py-2.5 px-3 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-2 bg-terracotta text-white shadow-sm cursor-pointer';
+        tabActiveBtn.setAttribute('aria-selected', 'true');
+        activeBadge.className = 'px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-white/20 text-white';
+
+        tabCompletedBtn.className = 'py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-2 text-stone-600 hover:bg-ivory cursor-pointer';
+        tabCompletedBtn.setAttribute('aria-selected', 'false');
+        completedBadge.className = 'px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-stone-200/80 text-charcoal';
+      } else {
+        tabCompletedBtn.className = 'py-2.5 px-3 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-2 bg-terracotta text-white shadow-sm cursor-pointer';
+        tabCompletedBtn.setAttribute('aria-selected', 'true');
+        completedBadge.className = 'px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-white/20 text-white';
+
+        tabActiveBtn.className = 'py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-2 text-stone-600 hover:bg-ivory cursor-pointer';
+        tabActiveBtn.setAttribute('aria-selected', 'false');
+        activeBadge.className = 'px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-stone-200/80 text-charcoal';
+      }
+
+      const cardsList = document.getElementById('cardsList');
+
+      if (currentTab === 'active') {
+        if (activeItems.length === 0) {
+          cardsList.innerHTML = `
+            <div class="bg-white rounded-2xl border border-marigoldSoft p-6 sm:p-8 text-center space-y-3 shadow-sm">
+              <div class="w-14 h-14 mx-auto rounded-2xl bg-marigoldCream border border-marigoldSoft flex items-center justify-center text-2xl">
+                🎉
+              </div>
+              <h2 class="text-lg font-extrabold text-charcoal">
+                All 3 Week 1 activities completed! 🎉
+              </h2>
+              <p class="text-xs sm:text-sm text-stone-600 max-w-md mx-auto leading-relaxed">
+                Great job! Day 1, Day 2, and Day 3 of <strong>Week 1: Drawing &amp; Colouring</strong> have all been shared and moved to the <strong>Completed</strong> tab.
+              </p>
+              <div class="pt-2 flex flex-wrap items-center justify-center gap-2.5">
+                <button
+                  id="viewCompletedEmptyBtn"
+                  type="button"
+                  class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-terracotta hover:bg-terracottaHover text-white transition cursor-pointer"
+                >
+                  View Completed (${completedItems.length})
+                </button>
+                <button
+                  id="resetAllEmptyBtn"
+                  type="button"
+                  class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-ivory hover:bg-stone-200/70 text-charcoal border border-warmborder transition cursor-pointer"
+                >
+                  Reset Week 1
+                </button>
+              </div>
+            </div>
+          `;
+
+          document.getElementById('viewCompletedEmptyBtn')?.addEventListener('click', () => {
+            currentTab = 'completed';
+            renderApp();
+          });
+          document.getElementById('resetAllEmptyBtn')?.addEventListener('click', () => {
+            completedMap = {};
+            saveToStorage(STORAGE_KEYS.COMPLETED, completedMap);
+            setBannerStatus('Reset all 3 Week 1 days back to <strong>Active</strong>.', 'info');
+            renderApp();
+          });
+          return;
+        }
+
+        cardsList.innerHTML = activeItems.map((item) => renderCard(item, false)).join('');
+      } else {
+        if (completedItems.length === 0) {
+          cardsList.innerHTML = `
+            <div class="bg-white rounded-2xl border border-warmborder p-6 sm:p-8 text-center space-y-2.5">
+              <p class="text-sm font-extrabold text-charcoal">No completed activities yet</p>
+              <p class="text-xs text-stone-500 max-w-sm mx-auto leading-relaxed">
+                When you tap <strong>Share on WhatsApp</strong> or <strong>Mark Done</strong> on an Active day, it automatically moves here with a timestamp.
+              </p>
+              <div class="pt-2">
+                <button
+                  id="goActiveEmptyBtn"
+                  type="button"
+                  class="px-4 py-2.5 rounded-xl text-xs font-bold bg-marigoldCream hover:bg-amber-100 text-amber-950 border border-marigoldSoft transition cursor-pointer"
+                >
+                  Go to Active (${activeItems.length})
+                </button>
+              </div>
+            </div>
+          `;
+          document.getElementById('goActiveEmptyBtn')?.addEventListener('click', () => {
+            currentTab = 'active';
+            renderApp();
+          });
+          return;
+        }
+
+        cardsList.innerHTML = completedItems.map((item) => renderCard(item, true)).join('');
+      }
+
+      bindCardEvents();
+    }
+
+    function bindCardEvents() {
+      document.querySelectorAll('[data-share-btn]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-share-btn');
+          const item = WEEK1_ITEMS.find((x) => x.id === id);
+          if (item) handleShareOnWhatsApp(item);
+        });
+      });
+
+      document.querySelectorAll('[data-copy-btn]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-copy-btn');
+          const item = WEEK1_ITEMS.find((x) => x.id === id);
+          if (item) handleCopyCaption(item);
+        });
+      });
+
+      document.querySelectorAll('[data-mark-done]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-mark-done');
+          const item = WEEK1_ITEMS.find((x) => x.id === id);
+          if (!item) return;
+          const nowTime = new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+          markItemCompleted(item.id, `Marked done at ${nowTime}`);
+          setBannerStatus(
+            `Marked <strong>${escapeHtml(item.dayBadge)}</strong> as done and moved to <strong>Completed</strong>.`,
+            'success'
+          );
+        });
+      });
+
+      document.querySelectorAll('[data-move-active]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-move-active');
+          moveItemBackToActive(id);
+        });
+      });
+
+      document.querySelectorAll('[data-toggle-edit]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-toggle-edit');
+          if (expandedCaptionIds.has(id)) {
+            expandedCaptionIds.delete(id);
+          } else {
+            expandedCaptionIds.add(id);
+          }
+          renderApp();
+        });
+      });
+
+      document.querySelectorAll('[data-caption-editor]').forEach((textarea) => {
+        textarea.addEventListener('input', (e) => {
+          const id = textarea.getAttribute('data-caption-editor');
+          customCaptions[id] = e.target.value;
+          saveToStorage(STORAGE_KEYS.CAPTIONS, customCaptions);
+        });
+      });
+    }
+
+    // =========================================================================
+    // 7. GITHUB SETUP DRAWER CONTROLS
+    // =========================================================================
+    const openSetupBtn = document.getElementById('openSetupBtn');
+    const closeSetupBtn = document.getElementById('closeSetupBtn');
+    const drawerBackdrop = document.getElementById('drawerBackdrop');
+    const setupDrawer = document.getElementById('setupDrawer');
+    const githubUsernameInput = document.getElementById('githubUsernameInput');
+    const githubRepoInput = document.getElementById('githubRepoInput');
+    const githubBranchInput = document.getElementById('githubBranchInput');
+    const sampleUrlPreview = document.getElementById('sampleUrlPreview');
+    const saveGithubConfigBtn = document.getElementById('saveGithubConfigBtn');
+    const resetProgressBtn = document.getElementById('resetProgressBtn');
+    const resetCaptionsBtn = document.getElementById('resetCaptionsBtn');
+
+    function syncDrawerInputs() {
+      githubUsernameInput.value = isPlaceholderUsername() ? '' : CONFIG.githubUser;
+      githubRepoInput.value = CONFIG.repoName || 'varnam-whatsapp-assets';
+      githubBranchInput.value = CONFIG.branch || 'main';
+      updateSampleUrlPreview();
+    }
+
+    function updateSampleUrlPreview() {
+      const u = githubUsernameInput.value.trim() || PLACEHOLDER_USER;
+      const r = githubRepoInput.value.trim() || 'varnam-whatsapp-assets';
+      const b = githubBranchInput.value.trim() || 'main';
+      sampleUrlPreview.textContent = `https://raw.githubusercontent.com/${u}/${r}/${b}/1Dec-Day1-Week1.png`;
+    }
+
+    function openSetupDrawer() {
+      syncDrawerInputs();
+      drawerBackdrop.classList.remove('hidden');
+      requestAnimationFrame(() => {
+        drawerBackdrop.classList.remove('opacity-0');
+        setupDrawer.classList.remove('translate-x-full');
+      });
+    }
+
+    function closeSetupDrawer() {
+      drawerBackdrop.classList.add('opacity-0');
+      setupDrawer.classList.add('translate-x-full');
+      setTimeout(() => {
+        drawerBackdrop.classList.add('hidden');
+      }, 250);
+    }
+
+    openSetupBtn.addEventListener('click', openSetupDrawer);
+    closeSetupBtn.addEventListener('click', closeSetupDrawer);
+    drawerBackdrop.addEventListener('click', closeSetupDrawer);
+
+    githubUsernameInput.addEventListener('input', updateSampleUrlPreview);
+    githubRepoInput.addEventListener('input', updateSampleUrlPreview);
+    githubBranchInput.addEventListener('input', updateSampleUrlPreview);
+
+    saveGithubConfigBtn.addEventListener('click', () => {
+      const enteredUser = githubUsernameInput.value.trim();
+      CONFIG = {
+        githubUser: enteredUser || PLACEHOLDER_USER,
+        repoName: githubRepoInput.value.trim() || 'varnam-whatsapp-assets',
+        branch: githubBranchInput.value.trim() || 'main'
+      };
+      saveToStorage(STORAGE_KEYS.CONFIG, CONFIG);
+      closeSetupDrawer();
+      renderApp();
+
+      if (isPlaceholderUsername()) {
+        setBannerStatus('GitHub username cleared. Enter your username in <strong>GitHub Setup</strong> to load live images.', 'info');
+      } else {
+        setBannerStatus(
+          `Saved GitHub repository <code>${escapeHtml(CONFIG.githubUser)}/${escapeHtml(CONFIG.repoName)}</code>. Live Week 1 posters are loaded!`,
+          'success'
+        );
+      }
+    });
+
+    resetProgressBtn.addEventListener('click', () => {
+      completedMap = {};
+      saveToStorage(STORAGE_KEYS.COMPLETED, completedMap);
+      currentTab = 'active';
+      closeSetupDrawer();
+      renderApp();
+      setBannerStatus('Moved all 3 Week 1 activities back to the <strong>Active</strong> tab.', 'info');
+    });
+
+    resetCaptionsBtn.addEventListener('click', () => {
+      customCaptions = {};
+      expandedCaptionIds.clear();
+      saveToStorage(STORAGE_KEYS.CAPTIONS, customCaptions);
+      closeSetupDrawer();
+      renderApp();
+      setBannerStatus('Restored default Week 1 captions for Day 1, Day 2, and Day 3.', 'info');
+    });
+
+    // Tab switching listeners
+    document.getElementById('tabActiveBtn').addEventListener('click', () => {
+      currentTab = 'active';
+      renderApp();
+    });
+
+    document.getElementById('tabCompletedBtn').addEventListener('click', () => {
+      currentTab = 'completed';
+      renderApp();
+    });
+
+    // Initial Boot
+    if (!isPlaceholderUsername()) {
+      setBannerStatus(
+        `Connected to <code>${escapeHtml(CONFIG.githubUser)}/${escapeHtml(CONFIG.repoName)}</code>. Ready to share Week 1 activities!`,
+        'success'
+      );
+    }
+    renderApp();
+  </script>
+</body>
+</html>

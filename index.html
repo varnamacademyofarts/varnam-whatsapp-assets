@@ -97,20 +97,41 @@
   <!-- Main Mobile-First Container -->
   <main class="max-w-2xl mx-auto px-4 py-5 space-y-4">
 
-    <!-- Week 1 Context & Repo Pill Banner -->
-    <section class="bg-white rounded-2xl border border-warmborder p-4 border-l-4 border-l-terracotta space-y-2">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-marigoldCream text-amber-950 border border-marigoldSoft">
-          Weeks 1 – 5 · Days 1 to 15 Ready
-        </span>
-        <span id="repoStatusPill" class="text-[11px] font-mono text-stone-500 truncate max-w-full">
-          varnamacademyofarts/varnam-whatsapp-assets
-        </span>
-      </div>
-      <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
-        Tap <strong class="text-charcoal">Share on WhatsApp</strong> on any day below to send its poster image with the caption together in a single message. Once shared, that day automatically moves to <strong class="text-charcoal">Completed</strong>.
-      </p>
-    </section>
+    <!-- Primary Workflow Navigation Bar (3 Separate Tabs) -->
+    <nav aria-label="Primary Workflow Navigation" class="bg-white p-1.5 rounded-2xl border border-warmborder grid grid-cols-3 gap-1.5 shadow-sm">
+      <button
+        id="mainNavInviteBtn"
+        type="button"
+        data-main-tab="invite"
+        aria-selected="false"
+        class="py-2.5 px-2 rounded-xl text-[11px] sm:text-xs font-bold transition flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-1.5 text-stone-600 hover:bg-ivory cursor-pointer"
+      >
+        <span class="px-1.5 py-0.5 rounded-md text-[10px] font-extrabold bg-terracottaSoft text-terracotta">1</span>
+        <span class="truncate max-w-full">Invite Leads</span>
+      </button>
+
+      <button
+        id="mainNavWelcomeBtn"
+        type="button"
+        data-main-tab="welcome"
+        aria-selected="false"
+        class="py-2.5 px-2 rounded-xl text-[11px] sm:text-xs font-bold transition flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-1.5 text-stone-600 hover:bg-ivory cursor-pointer"
+      >
+        <span class="px-1.5 py-0.5 rounded-md text-[10px] font-extrabold bg-marigoldCream text-amber-950">2</span>
+        <span class="truncate max-w-full">Welcome &amp; Rules</span>
+      </button>
+
+      <button
+        id="mainNavActivitiesBtn"
+        type="button"
+        data-main-tab="activities"
+        aria-selected="true"
+        class="py-2.5 px-2 rounded-xl text-[11px] sm:text-xs font-extrabold transition flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-1.5 bg-terracotta text-white shadow-sm cursor-pointer"
+      >
+        <span class="px-1.5 py-0.5 rounded-md text-[10px] font-extrabold bg-white/20 text-white">3</span>
+        <span class="truncate max-w-full">Activities (15)</span>
+      </button>
+    </nav>
 
     <!-- Live Feedback Status Bar -->
     <div
@@ -125,59 +146,263 @@
       </div>
     </div>
 
-    <!-- Week Filter Pills -->
-    <div id="weekFilterBar" class="flex items-center gap-1.5 overflow-x-auto pb-0.5">
-      <button type="button" data-week-filter="ALL" class="px-3 py-1.5 rounded-full text-xs font-bold bg-charcoal text-white shrink-0 transition cursor-pointer">
-        All Weeks (15)
-      </button>
-      <button type="button" data-week-filter="Week 1" class="px-3 py-1.5 rounded-full text-xs font-bold bg-white text-stone-600 border border-warmborder hover:bg-ivory shrink-0 transition cursor-pointer">
-        Week 1 · Days 1–3
-      </button>
-      <button type="button" data-week-filter="Week 2" class="px-3 py-1.5 rounded-full text-xs font-bold bg-white text-stone-600 border border-warmborder hover:bg-ivory shrink-0 transition cursor-pointer">
-        Week 2 · Days 4–6
-      </button>
-      <button type="button" data-week-filter="Week 3" class="px-3 py-1.5 rounded-full text-xs font-bold bg-white text-stone-600 border border-warmborder hover:bg-ivory shrink-0 transition cursor-pointer">
-        Week 3 · Days 7–9
-      </button>
-      <button type="button" data-week-filter="Week 4" class="px-3 py-1.5 rounded-full text-xs font-bold bg-white text-stone-600 border border-warmborder hover:bg-ivory shrink-0 transition cursor-pointer">
-        Week 4 · Days 10–12
-      </button>
-      <button type="button" data-week-filter="Week 5" class="px-3 py-1.5 rounded-full text-xs font-bold bg-white text-stone-600 border border-warmborder hover:bg-ivory shrink-0 transition cursor-pointer">
-        Week 5 · Days 13–15
-      </button>
+    <!-- TAB 1 PANEL: Invite Leads & Past Students (With Group Link) -->
+    <div id="mainPanelInvite" class="hidden space-y-4">
+      <section id="oneToOneInviteCard" class="bg-white rounded-2xl border border-warmborder border-l-4 border-l-terracotta p-4 sm:p-5 shadow-sm space-y-3">
+        <div class="space-y-0.5 min-w-0">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-extrabold bg-terracottaSoft text-terracotta border border-terracotta/25">
+              📲 Step 1 · 1-on-1 Personal Invite
+            </span>
+          </div>
+          <h2 class="text-base sm:text-lg font-extrabold text-charcoal pt-0.5">
+            Invite Leads &amp; Past Students (With Group Link)
+          </h2>
+          <p class="text-xs text-stone-500">
+            Send individually to Meta ad enquiries, recently quit students, or inactive families before adding them to the group.
+          </p>
+        </div>
+
+        <div id="oneToOneInviteBody" class="space-y-3">
+          <!-- Audience Segment Pills -->
+          <div class="grid grid-cols-3 gap-1.5 bg-ivory p-1 rounded-xl border border-warmborder">
+            <button
+              type="button"
+              data-invite-segment="meta"
+              class="py-2 px-2 rounded-lg text-[11px] sm:text-xs font-extrabold bg-terracotta text-white shadow-sm transition cursor-pointer"
+            >
+              Meta Ads Leads
+            </button>
+            <button
+              type="button"
+              data-invite-segment="recentQuit"
+              class="py-2 px-2 rounded-lg text-[11px] sm:text-xs font-bold text-stone-600 hover:bg-white transition cursor-pointer"
+            >
+              Recently Quit
+            </button>
+            <button
+              type="button"
+              data-invite-segment="inactive"
+              class="py-2 px-2 rounded-lg text-[11px] sm:text-xs font-bold text-stone-600 hover:bg-white transition cursor-pointer"
+            >
+              Inactive / Old
+            </button>
+          </div>
+
+          <!-- Group Invite Link & Optional Parent Name -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <div>
+              <label for="groupInviteLinkInput" class="block text-[11px] font-extrabold text-charcoal mb-1">
+                WhatsApp Group Invite Link *
+              </label>
+              <input
+                id="groupInviteLinkInput"
+                type="url"
+                placeholder="https://chat.whatsapp.com/..."
+                class="w-full rounded-xl border border-warmborder bg-ivory focus:bg-white focus:outline-none focus:ring-2 focus:ring-terracotta/30 focus:border-terracotta px-3 py-2 text-xs font-mono text-charcoal"
+              />
+            </div>
+            <div>
+              <label for="inviteRecipientNameInput" class="block text-[11px] font-extrabold text-charcoal mb-1">
+                Parent / Child Name (Optional)
+              </label>
+              <input
+                id="inviteRecipientNameInput"
+                type="text"
+                placeholder="e.g. Priya / Aarav (leave blank for generic)"
+                class="w-full rounded-xl border border-warmborder bg-ivory focus:bg-white focus:outline-none focus:ring-2 focus:ring-terracotta/30 focus:border-terracotta px-3 py-2 text-xs text-charcoal"
+              />
+            </div>
+          </div>
+
+          <!-- Message Preview / Editor -->
+          <div class="rounded-2xl bg-ivory border border-warmborder p-3.5 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span id="inviteSegmentTag" class="text-[11px] font-extrabold uppercase tracking-wider text-stone-500">
+                Meta Ads / Interested Enquiry Template
+              </span>
+              <div class="flex items-center gap-3">
+                <button
+                  id="copyInviteBtn"
+                  type="button"
+                  class="text-xs font-bold text-amber-800 hover:underline cursor-pointer"
+                >
+                  <span id="copyInviteText">Copy Invite</span>
+                </button>
+                <button
+                  id="editInviteBtn"
+                  type="button"
+                  class="text-xs font-bold text-terracotta hover:underline cursor-pointer"
+                >
+                  Edit Text
+                </button>
+              </div>
+            </div>
+
+            <pre id="inviteMessageDisplay" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-charcoal leading-relaxed"></pre>
+            <textarea
+              id="inviteMessageEditor"
+              rows="9"
+              class="hidden w-full rounded-xl border border-terracotta/40 bg-white focus:outline-none focus:ring-2 focus:ring-terracotta/25 p-3 text-xs sm:text-sm text-charcoal leading-relaxed"
+            ></textarea>
+          </div>
+
+          <button
+            id="sendOneToOneInviteBtn"
+            type="button"
+            class="w-full py-3.5 px-4 rounded-xl bg-terracotta hover:bg-terracottaHover text-white active:scale-[0.99] font-bold text-xs sm:text-sm shadow-sm flex items-center justify-center gap-2 transition cursor-pointer"
+          >
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 2L11 13"></path>
+              <path d="M22 2l-7 20-4-9-9-4 20-7z"></path>
+            </svg>
+            <span>Send 1-on-1 Invite on WhatsApp</span>
+          </button>
+        </div>
+      </section>
     </div>
 
-    <!-- Top Segmented Tab Bar: Active (N) vs. Completed (N) -->
-    <nav aria-label="Activity Status Tabs" class="bg-white p-1.5 rounded-2xl border border-warmborder grid grid-cols-2 gap-1.5 shadow-sm">
-      <button
-        id="tabActiveBtn"
-        type="button"
-        role="tab"
-        aria-selected="true"
-        class="py-2.5 px-3 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-2 bg-terracotta text-white shadow-sm cursor-pointer"
-      >
-        <span>Active</span>
-        <span id="activeCountBadge" class="px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-white/20 text-white">
-          3
-        </span>
-      </button>
+    <!-- TAB 2 PANEL: Group Welcome & Challenge Rules -->
+    <div id="mainPanelWelcome" class="hidden space-y-4">
+      <section id="welcomeRulesCard" class="bg-white rounded-2xl border border-warmborder border-l-4 border-l-marigold p-4 sm:p-5 shadow-sm space-y-3">
+        <div class="space-y-0.5 min-w-0">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-extrabold bg-marigoldCream text-amber-950 border border-marigoldSoft">
+              📌 Step 2 · Send First in Group
+            </span>
+            <span id="welcomeSentBadge" class="hidden items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-800 border border-emerald-200">
+              ✓ Sent to Group
+            </span>
+          </div>
+          <h2 class="text-base sm:text-lg font-extrabold text-charcoal pt-0.5">
+            Group Welcome &amp; Challenge Rules
+          </h2>
+          <p class="text-xs text-stone-500">
+            Post this kickoff message first (keep group on <strong>Admins Only</strong> outside submission hours).
+          </p>
+        </div>
 
-      <button
-        id="tabCompletedBtn"
-        type="button"
-        role="tab"
-        aria-selected="false"
-        class="py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-2 text-stone-600 hover:bg-ivory cursor-pointer"
-      >
-        <span>Completed</span>
-        <span id="completedCountBadge" class="px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-stone-200/80 text-charcoal">
-          0
-        </span>
-      </button>
-    </nav>
+        <div id="welcomeRulesBody" class="space-y-3">
+          <div class="rounded-2xl bg-ivory border border-warmborder p-3.5 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] font-extrabold uppercase tracking-wider text-stone-500">
+                Initial Group Announcement
+              </span>
+              <div class="flex items-center gap-3">
+                <button
+                  id="copyWelcomeBtn"
+                  type="button"
+                  class="text-xs font-bold text-amber-800 hover:underline cursor-pointer"
+                >
+                  <span id="copyWelcomeText">Copy Message</span>
+                </button>
+                <button
+                  id="editWelcomeBtn"
+                  type="button"
+                  class="text-xs font-bold text-terracotta hover:underline cursor-pointer"
+                >
+                  Edit Message
+                </button>
+              </div>
+            </div>
 
-    <!-- Cards Container -->
-    <section id="cardsList" aria-label="Week 1 Activities" class="space-y-4 pb-8"></section>
+            <pre id="welcomeMessageDisplay" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-charcoal leading-relaxed"></pre>
+            <textarea
+              id="welcomeMessageEditor"
+              rows="11"
+              class="hidden w-full rounded-xl border border-terracotta/40 bg-white focus:outline-none focus:ring-2 focus:ring-terracotta/25 p-3 text-xs sm:text-sm text-charcoal leading-relaxed"
+            ></textarea>
+          </div>
+
+          <button
+            id="shareWelcomeBtn"
+            type="button"
+            class="w-full py-3.5 px-4 rounded-xl bg-charcoal hover:bg-stone-800 text-white active:scale-[0.99] font-bold text-xs sm:text-sm shadow-sm flex items-center justify-center gap-2 transition cursor-pointer"
+          >
+            <svg class="w-4 h-4 shrink-0 text-marigoldSoft" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 2L11 13"></path>
+              <path d="M22 2l-7 20-4-9-9-4 20-7z"></path>
+            </svg>
+            <span>Send Welcome &amp; Rules on WhatsApp</span>
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <!-- TAB 3 PANEL: Daily Activities (Weeks 1–5) -->
+    <div id="mainPanelActivities" class="space-y-4">
+      <!-- Today's Scheduled Activity Quick-Highlight Banner -->
+      <div id="todaySpotlightBanner"></div>
+
+      <!-- Week 1 Context & Repo Pill Banner -->
+      <section class="bg-white rounded-2xl border border-warmborder p-4 border-l-4 border-l-terracotta space-y-2">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-marigoldCream text-amber-950 border border-marigoldSoft">
+            Weeks 1 – 5 · Days 1 to 15 Ready
+          </span>
+          <span id="repoStatusPill" class="text-[11px] font-mono text-stone-500 truncate max-w-full">
+            varnamacademyofarts/varnam-whatsapp-assets
+          </span>
+        </div>
+        <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+          Tap <strong class="text-charcoal">Share on WhatsApp</strong> on any day below to send its poster image with the caption together in a single message. Once shared, that day automatically moves to <strong class="text-charcoal">Completed</strong>.
+        </p>
+      </section>
+
+      <!-- Week Filter Pills -->
+      <div id="weekFilterBar" class="flex items-center gap-1.5 overflow-x-auto pb-0.5">
+        <button type="button" data-week-filter="ALL" class="px-3 py-1.5 rounded-full text-xs font-bold bg-charcoal text-white shrink-0 transition cursor-pointer">
+          All Weeks (15)
+        </button>
+        <button type="button" data-week-filter="Week 1" class="px-3 py-1.5 rounded-full text-xs font-bold bg-white text-stone-600 border border-warmborder hover:bg-ivory shrink-0 transition cursor-pointer">
+          Week 1 · Days 1–3
+        </button>
+        <button type="button" data-week-filter="Week 2" class="px-3 py-1.5 rounded-full text-xs font-bold bg-white text-stone-600 border border-warmborder hover:bg-ivory shrink-0 transition cursor-pointer">
+          Week 2 · Days 4–6
+        </button>
+        <button type="button" data-week-filter="Week 3" class="px-3 py-1.5 rounded-full text-xs font-bold bg-white text-stone-600 border border-warmborder hover:bg-ivory shrink-0 transition cursor-pointer">
+          Week 3 · Days 7–9
+        </button>
+        <button type="button" data-week-filter="Week 4" class="px-3 py-1.5 rounded-full text-xs font-bold bg-white text-stone-600 border border-warmborder hover:bg-ivory shrink-0 transition cursor-pointer">
+          Week 4 · Days 10–12
+        </button>
+        <button type="button" data-week-filter="Week 5" class="px-3 py-1.5 rounded-full text-xs font-bold bg-white text-stone-600 border border-warmborder hover:bg-ivory shrink-0 transition cursor-pointer">
+          Week 5 · Days 13–15
+        </button>
+      </div>
+
+      <!-- Sub-Tab Bar: Active (N) vs. Completed (N) -->
+      <nav aria-label="Activity Status Tabs" class="bg-white p-1.5 rounded-2xl border border-warmborder grid grid-cols-2 gap-1.5 shadow-sm">
+        <button
+          id="tabActiveBtn"
+          type="button"
+          role="tab"
+          aria-selected="true"
+          class="py-2.5 px-3 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-2 bg-terracotta text-white shadow-sm cursor-pointer"
+        >
+          <span>Active</span>
+          <span id="activeCountBadge" class="px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-white/20 text-white">
+            15
+          </span>
+        </button>
+
+        <button
+          id="tabCompletedBtn"
+          type="button"
+          role="tab"
+          aria-selected="false"
+          class="py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-2 text-stone-600 hover:bg-ivory cursor-pointer"
+        >
+          <span>Completed</span>
+          <span id="completedCountBadge" class="px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-stone-200/80 text-charcoal">
+            0
+          </span>
+        </button>
+      </nav>
+
+      <!-- Cards Container -->
+      <section id="cardsList" aria-label="Challenge Activities" class="space-y-4 pb-8"></section>
+    </div>
   </main>
 
   <!-- GitHub Setup & CONFIG Slide-Over Drawer -->
@@ -510,8 +735,87 @@
     const STORAGE_KEYS = {
       CONFIG: 'varnam_wa_week1_config_v4',
       COMPLETED: 'varnam_wa_week1_completed_v1',
-      CAPTIONS: 'varnam_wa_week1_captions_v1'
+      CAPTIONS: 'varnam_wa_week1_captions_v1',
+      WELCOME: 'varnam_wa_welcome_v1',
+      INVITE: 'varnam_wa_1to1_invite_v1'
     };
+
+    const INVITE_SEGMENT_META = {
+      meta: {
+        label: 'Meta Ads / Interested Enquiry Template',
+        buildDefault: (greeting, linkText) =>
+`${greeting} greetings from *Varnam Academy of Arts*! 🎨
+
+Thank you for showing interest in art classes for your child recently. Before our *January 2027* batches begin, we are hosting a *Free December Art Challenge* (15 fun, short activities across 5 weeks — 3 activities every week) to keep kids creatively engaged and off screens!
+
+✨ *What’s inside:*
+• Easy guided Drawing, Painting & Art Quiz tasks (Tue, Thu & Sat)
+• Personal encouraging feedback from our teachers
+• *3 active participants* win *1 Month of Free Art Classes* in January 2027! 🎉
+
+Tap here to join our December Art Group before we kick off:
+👉 ${linkText}
+
+Warm regards,
+*Varnam Academy of Arts* (Kundrathur & Madhanandhapuram)`
+      },
+      recentQuit: {
+        label: 'Recently Quit Student Re-Connect Template',
+        buildDefault: (greeting, linkText) =>
+`${greeting} warm greetings from *Varnam Academy of Arts*! 🎨
+
+We’ve missed seeing your child in class! We completely understand how busy school schedules and routines can get, so we’d love to invite your child back for something light, fun, and pressure-free this December.
+
+We are hosting a *Free December Art Challenge* (15 short, creative activities across 5 weeks — just 3 tasks a week from home) so your child can stay connected with art at their own pace, with personal feedback from our teachers—plus a chance to win *1 Month of Free Art Classes* in January 2027! 🎉
+
+Tap here to join our December Art Group:
+👉 ${linkText}
+
+Would love to see your child’s creativity again! ❤️
+*Varnam Academy of Arts* (Kundrathur & Madhanandhapuram)`
+      },
+      inactive: {
+        label: 'Long-Time Inactive / Past Student Template',
+        buildDefault: (greeting, linkText) =>
+`${greeting} warm wishes from *Varnam Academy of Arts*! 🖌️✨
+
+It’s been a while since we last connected, and we hope your child is doing wonderfully! This December, we’re bringing our young artists together for a *Free December 2026 Art Activity Challenge* — 15 fun, bite-sized creative tasks over 5 weeks (3 activities a week) to spark imagination and build confidence before 2027.
+
+🏆 *Bonus:* 3 active creative participants will win *1 Month of Free Art Classes* in January 2027!
+
+No prior preparation needed—just pencils, colours, and creativity. Tap below to join the group:
+👉 ${linkText}
+
+Warm regards,
+*Varnam Academy of Arts* (Kundrathur & Madhanandhapuram)`
+      }
+    };
+
+    const DEFAULT_WELCOME_MESSAGE =
+`🎨 *Varnam December Art Challenge – 15 Activities | 5 Weeks | Endless Creativity!* ✨
+
+Let your child’s creativity shine this December! *Varnam Academy of Arts* brings you an exciting *December 2026 Art Activity Challenge*, specially designed to nurture imagination, artistic skills, focus, and creative confidence.
+
+📌 *15 Activities • 5 Weeks • 3 Activities Every Week!*
+
+🗓️ *Our 5-Week Creative Journey:*
+🖍️ *Week 1 – Drawing & Colouring:* Explore simple drawing techniques and bring ideas to life with colours.
+🖌️ *Week 2 – Drawing & Painting:* Learn, practise, and create vibrant artworks using drawing and painting techniques.
+🧠 *Week 3 – Art Quiz:* Have fun, discover art facts, and test your artistic knowledge!
+💡 *Week 4 – Creativity Platform:* Think beyond the ordinary and create something unique using your imagination.
+📸 *Week 5 – Your Art Journey:* Share your artwork photos, short videos, creative experiences, and build your own mini art portfolio!
+
+⏰ *How This Group Works:*
+• *Activity Days:* New activity posters drop every *Tuesday, Thursday & Saturday at 10:00 AM*.
+• *Submission Window:* To keep the group clean and spam-free, chat opens from *6:00 PM to 8:30 PM* on activity days for sharing your child's artwork with their *Name & Age*.
+• *Personal Feedback:* Our teachers will review submissions and share encouraging guidance!
+
+🏆 *A Special Surprise!*
+At the end of all 15 activities, *3 outstanding creative participants* will be selected and awarded *one month of free art classes in January 2027* at Varnam Academy of Arts! 🎉
+_(Selection is based on consistency and creativity. Terms & conditions apply.)_
+
+This December, don’t just draw… imagine, explore, experiment, create, and celebrate your talent! ❤️
+Start your child’s art journey in 2027 fabulously with *Varnam Academy of Arts* (Kundrathur & Madhanandhapuram)! 🖌️🎨`;
 
     const DEFAULT_GITHUB_CONFIG = {
       githubUser: 'varnamacademyofarts',
@@ -539,6 +843,7 @@
     const CHALLENGE_ITEMS = [
       {
         id: 'day1-week1',
+        scheduledDate: '2026-12-01',
         weekGroup: 'Week 1',
         dayBadge: 'Week 1 · Day 1 · Dec 1',
         filename: '1Dec-Day1-Week1.png',
@@ -558,6 +863,7 @@ Welcome to Activity #1 of our Drawing & Colouring week! Check today's poster and
       },
       {
         id: 'day2-week1',
+        scheduledDate: '2026-12-02',
         weekGroup: 'Week 1',
         dayBadge: 'Week 1 · Day 2 · Dec 2',
         filename: '2Dec-Day2-Week1.png',
@@ -577,6 +883,7 @@ Ready for Activity #2! Today's task focuses on neat outlines, observation, and s
       },
       {
         id: 'day3-week1',
+        scheduledDate: '2026-12-03',
         weekGroup: 'Week 1',
         dayBadge: 'Week 1 · Day 3 · Dec 3',
         filename: '3Dec-Day3-Week1.png',
@@ -595,6 +902,7 @@ Here is Activity #3 — our Week 1 Drawing & Colouring finale! Let your child co
       },
       {
         id: 'day4-week2',
+        scheduledDate: '2026-12-08',
         weekGroup: 'Week 2',
         dayBadge: 'Week 2 · Day 4 · Dec 8',
         filename: '8Dec-Day4-Week2.png',
@@ -617,6 +925,7 @@ Welcome to Week 2: *From Drawing to Painting!* Follow the 4 simple steps on toda
       },
       {
         id: 'day5-week2',
+        scheduledDate: '2026-12-09',
         weekGroup: 'Week 2',
         dayBadge: 'Week 2 · Day 5 · Dec 9',
         filename: '9Dec-Day5-Week2.png',
@@ -639,6 +948,7 @@ Today's task is *Drawing Step by Step with Painting Final!* Help your child draw
       },
       {
         id: 'day6-week2',
+        scheduledDate: '2026-12-10',
         weekGroup: 'Week 2',
         dayBadge: 'Week 2 · Day 6 · Dec 10',
         filename: '10Dec-Day6-Week2.png',
@@ -661,6 +971,7 @@ Draw it neatly and paint it beautifully with your favourite colours!
       },
       {
         id: 'day7-week3',
+        scheduledDate: '2026-12-15',
         weekGroup: 'Week 3',
         dayBadge: 'Week 3 · Day 7 · Dec 15',
         filename: '15Dec-Day7-Week3.png',
@@ -683,6 +994,7 @@ It's *Art Fun Quiz* day! Test your child's art knowledge with the 4 visual quest
       },
       {
         id: 'day8-week3',
+        scheduledDate: '2026-12-16',
         weekGroup: 'Week 3',
         dayBadge: 'Week 3 · Day 8 · Dec 16',
         filename: '16Dec-Day8-Week3.png',
@@ -706,6 +1018,7 @@ Ready for Round 2 of our *Art Fun Quiz — Match – Choose – Think!* Let's se
       },
       {
         id: 'day9-week3',
+        scheduledDate: '2026-12-17',
         weekGroup: 'Week 3',
         dayBadge: 'Week 3 · Day 9 · Dec 17',
         filename: '17Dec-Day9-Week3.png',
@@ -729,6 +1042,7 @@ Are you an *Art Smart Kid?* Complete our Week 3 Quiz Finale by answering all 5 q
       },
       {
         id: 'day10-week4',
+        scheduledDate: '2026-12-22',
         weekGroup: 'Week 4',
         dayBadge: 'Week 4 · Day 10 · Dec 22',
         filename: '22Dec-Day10-Week4.png',
@@ -751,6 +1065,7 @@ Draw, imagine, and colour it in your own creative style!
       },
       {
         id: 'day11-week4',
+        scheduledDate: '2026-12-23',
         weekGroup: 'Week 4',
         dayBadge: 'Week 4 · Day 11 · Dec 23',
         filename: '23Dec-Day11-Week4.png',
@@ -775,6 +1090,7 @@ Create your own colourful landscape and paint it with joy!
       },
       {
         id: 'day12-week4',
+        scheduledDate: '2026-12-24',
         weekGroup: 'Week 4',
         dayBadge: 'Week 4 · Day 12 · Dec 24',
         filename: '24Dec-Day12-Week4.png',
@@ -793,6 +1109,7 @@ Time for *Creative Work — Create Something Unique!* Let your child make a crea
       },
       {
         id: 'day13-week5',
+        scheduledDate: '2026-12-29',
         weekGroup: 'Week 5',
         dayBadge: 'Week 5 · Day 13 · Dec 29',
         filename: '29Dec-Day13-Week5.png',
@@ -812,6 +1129,7 @@ Don't keep your child's creativity hidden in your phone gallery—every artwork 
       },
       {
         id: 'day14-week5',
+        scheduledDate: '2026-12-30',
         weekGroup: 'Week 5',
         dayBadge: 'Week 5 · Day 14 · Dec 30',
         filename: '30Dec-Day14-Week5.png',
@@ -833,6 +1151,7 @@ Today is *Video Submission Day!* Record a short *30–60 second video* of your c
       },
       {
         id: 'day15-week5',
+        scheduledDate: '2026-12-31',
         weekGroup: 'Week 5',
         dayBadge: 'Week 5 · Day 15 · Dec 31',
         filename: '31Dec-Day15-Week5.png',
@@ -938,10 +1257,104 @@ Celebrate the final day of 2026 by sharing a collage or photo of your child's fa
     // Map of { [itemId]: string } for any user-edited captions
     let customCaptions = loadFromStorage(STORAGE_KEYS.CAPTIONS, {});
 
+    // Welcome & Rules card state
+    let welcomeState = loadFromStorage(STORAGE_KEYS.WELCOME, {
+      text: DEFAULT_WELCOME_MESSAGE,
+      sentAt: null,
+      collapsed: false
+    });
+    let isEditingWelcome = false;
+
+    // 1-on-1 Personal Invite card state
+    let inviteState = loadFromStorage(STORAGE_KEYS.INVITE, {
+      segment: 'meta',
+      groupLink: '',
+      recipientName: '',
+      customTemplates: {},
+      collapsed: false
+    });
+    let isEditingInvite = false;
+
     // UI transient state
+    let currentMainTab = 'activities'; // 'invite' | 'welcome' | 'activities'
     let currentTab = 'active'; // 'active' | 'completed'
     let selectedWeekFilter = 'ALL'; // 'ALL' | 'Week 1' | 'Week 2' | 'Week 3' | 'Week 4' | 'Week 5'
     let expandedCaptionIds = new Set(); // tracks cards with open caption editor
+
+    function setMainTab(tabName) {
+      currentMainTab = ['invite', 'welcome', 'activities'].includes(tabName) ? tabName : 'activities';
+
+      const panels = {
+        invite: document.getElementById('mainPanelInvite'),
+        welcome: document.getElementById('mainPanelWelcome'),
+        activities: document.getElementById('mainPanelActivities')
+      };
+
+      const buttons = {
+        invite: document.getElementById('mainNavInviteBtn'),
+        welcome: document.getElementById('mainNavWelcomeBtn'),
+        activities: document.getElementById('mainNavActivitiesBtn')
+      };
+
+      Object.keys(panels).forEach((key) => {
+        const isActive = key === currentMainTab;
+        if (panels[key]) {
+          panels[key].classList.toggle('hidden', !isActive);
+        }
+        const btn = buttons[key];
+        if (btn) {
+          btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+          const badge = btn.querySelector('span:first-child');
+          if (isActive) {
+            btn.className = 'py-2.5 px-2 rounded-xl text-[11px] sm:text-xs font-extrabold transition flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-1.5 bg-terracotta text-white shadow-sm cursor-pointer';
+            if (badge) badge.className = 'px-1.5 py-0.5 rounded-md text-[10px] font-extrabold bg-white/20 text-white';
+          } else {
+            btn.className = 'py-2.5 px-2 rounded-xl text-[11px] sm:text-xs font-bold transition flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-1.5 text-stone-600 hover:bg-ivory cursor-pointer';
+            if (badge) {
+              badge.className = key === 'welcome'
+                ? 'px-1.5 py-0.5 rounded-md text-[10px] font-extrabold bg-marigoldCream text-amber-950'
+                : 'px-1.5 py-0.5 rounded-md text-[10px] font-extrabold bg-terracottaSoft text-terracotta';
+            }
+          }
+        }
+      });
+    }
+
+    /**
+     * Finds the activity scheduled for today's local date (YYYY-MM-DD),
+     * or falls back to the next upcoming uncompleted activity so the user
+     * always sees which activity is due to send next.
+     */
+    function getHighlightedActivityInfo() {
+      const now = new Date();
+      const yyyy = now.getFullYear();
+      const mm = String(now.getMonth() + 1).padStart(2, '0');
+      const dd = String(now.getDate()).padStart(2, '0');
+      const todayIso = `${yyyy}-${mm}-${dd}`;
+
+      const exactToday = CHALLENGE_ITEMS.find((item) => item.scheduledDate === todayIso);
+      if (exactToday) {
+        return {
+          item: exactToday,
+          isExactToday: true,
+          label: 'TODAY’S ACTIVITY TO SEND'
+        };
+      }
+
+      const nextUpcoming = CHALLENGE_ITEMS.find(
+        (item) => item.scheduledDate >= todayIso && !completedMap[item.id]
+      ) || CHALLENGE_ITEMS.find((item) => !completedMap[item.id]);
+
+      if (nextUpcoming) {
+        return {
+          item: nextUpcoming,
+          isExactToday: false,
+          label: 'NEXT DUE TO SEND'
+        };
+      }
+
+      return null;
+    }
 
     // =========================================================================
     // 3. HELPERS
@@ -1177,12 +1590,10 @@ Celebrate the final day of 2026 by sharing a collage or photo of your child's fa
                 Image Preview Unavailable
               </span>
               <p class="text-xs font-bold text-charcoal">${escapeHtml(item.filename)}</p>
-              <p class="text-[11px] text-stone-500 max-w-xs mx-auto">
-                Verify that <code>${escapeHtml(CONFIG.repoName)}</code> is public or check the URL in <strong>GitHub Setup</strong>.
-              </p>
+              <p class="text-[11px] text-stone-500 break-all">${escapeHtml(rawUrl)}</p>
             </div>
           </div>
-          <div class="px-3 py-2 bg-white border-t border-warmborder flex items-center justify-between gap-2 text-[11px]">
+          <div class="px-3.5 py-2 border-t border-warmborder bg-white flex items-center justify-between gap-2 text-[11px]">
             <span class="font-mono text-stone-600 truncate">${escapeHtml(item.filename)}</span>
             <a
               href="${escapeHtml(rawUrl)}"
@@ -1197,13 +1608,34 @@ Celebrate the final day of 2026 by sharing a collage or photo of your child's fa
       `;
     }
 
-    function renderCard(item, isCompleted) {
+    function renderCard(item, isCompleted, highlightInfo) {
       const caption = getCaptionForItem(item);
       const isEditing = expandedCaptionIds.has(item.id);
       const completedMeta = completedMap[item.id];
+      const isHighlighted = Boolean(highlightInfo && highlightInfo.item && highlightInfo.item.id === item.id && !isCompleted);
+
+      const cardHighlightClasses = isHighlighted
+        ? 'ring-2 ring-marigold border-marigold bg-gradient-to-b from-marigoldCream/75 via-white to-white shadow-md'
+        : isCompleted
+          ? 'border-l-4 border-l-emerald-600'
+          : '';
 
       return `
-        <article class="bg-white rounded-2xl border border-warmborder p-4 sm:p-5 shadow-sm space-y-3.5 ${isCompleted ? 'border-l-4 border-l-emerald-600' : ''}">
+        <article id="card-${escapeHtml(item.id)}" class="bg-white rounded-2xl border border-warmborder p-4 sm:p-5 shadow-sm space-y-3.5 transition ${cardHighlightClasses}">
+          ${isHighlighted ? `
+            <div class="rounded-xl bg-marigold text-white px-3 py-2 flex items-center justify-between gap-2 shadow-sm">
+              <div class="flex items-center gap-2 min-w-0">
+                <span class="w-2 h-2 rounded-full bg-white animate-ping shrink-0"></span>
+                <span class="text-[11px] sm:text-xs font-extrabold uppercase tracking-wider truncate">
+                  ★ ${escapeHtml(highlightInfo.label)} · ${escapeHtml(item.dayBadge)}
+                </span>
+              </div>
+              <span class="text-[11px] font-bold bg-black/15 px-2 py-0.5 rounded-full shrink-0">
+                Due Now
+              </span>
+            </div>
+          ` : ''}
+
           <!-- Header Row: Day Pill, Title, Subtitle & Status/Quick Action -->
           <div class="flex items-start justify-between gap-2.5">
             <div class="space-y-1 min-w-0">
@@ -1306,6 +1738,59 @@ Celebrate the final day of 2026 by sharing a collage or photo of your child's fa
     }
 
     function renderApp() {
+      const highlightInfo = getHighlightedActivityInfo();
+      const spotlightBanner = document.getElementById('todaySpotlightBanner');
+
+      if (spotlightBanner) {
+        if (highlightInfo && highlightInfo.item) {
+          const target = highlightInfo.item;
+          const alreadySent = Boolean(completedMap[target.id]);
+          spotlightBanner.innerHTML = `
+            <section class="rounded-2xl border-2 border-marigold bg-marigoldCream p-4 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="space-y-1 min-w-0">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-extrabold bg-marigold text-white uppercase tracking-wider">
+                    ★ ${escapeHtml(highlightInfo.label)}
+                  </span>
+                  <span class="text-xs font-extrabold text-amber-950">
+                    ${escapeHtml(target.dayBadge)}
+                  </span>
+                  ${alreadySent ? `
+                    <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-emerald-100 text-emerald-900 border border-emerald-300">
+                      ✓ Already Sent
+                    </span>
+                  ` : ''}
+                </div>
+                <h2 class="text-sm sm:text-base font-extrabold text-charcoal truncate">
+                  ${escapeHtml(target.title)}
+                </h2>
+                <p class="text-xs text-stone-700 truncate">
+                  ${escapeHtml(target.windowNote)}
+                </p>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <button
+                  type="button"
+                  id="jumpToHighlightedBtn"
+                  class="px-3.5 py-2.5 rounded-xl text-xs font-extrabold bg-white hover:bg-amber-50 text-charcoal border border-marigoldSoft transition cursor-pointer"
+                >
+                  View Card ↓
+                </button>
+                <button
+                  type="button"
+                  id="sendHighlightedNowBtn"
+                  class="px-4 py-2.5 rounded-xl text-xs font-extrabold bg-terracotta hover:bg-terracottaHover text-white shadow-sm transition cursor-pointer"
+                >
+                  ${alreadySent ? 'Send Again' : 'Send Now'}
+                </button>
+              </div>
+            </section>
+          `;
+        } else {
+          spotlightBanner.innerHTML = '';
+        }
+      }
+
       const weekFilteredItems = selectedWeekFilter === 'ALL'
         ? CHALLENGE_ITEMS
         : CHALLENGE_ITEMS.filter((item) => item.weekGroup === selectedWeekFilter);
@@ -1401,7 +1886,7 @@ Celebrate the final day of 2026 by sharing a collage or photo of your child's fa
           return;
         }
 
-        cardsList.innerHTML = activeItems.map((item) => renderCard(item, false)).join('');
+        cardsList.innerHTML = activeItems.map((item) => renderCard(item, false, highlightInfo)).join('');
       } else {
         if (completedItems.length === 0) {
           cardsList.innerHTML = `
@@ -1412,26 +1897,347 @@ Celebrate the final day of 2026 by sharing a collage or photo of your child's fa
               </p>
               <div class="pt-2">
                 <button
-                  id="goActiveEmptyBtn"
+                  id="backToActiveEmptyBtn"
                   type="button"
-                  class="px-4 py-2.5 rounded-xl text-xs font-bold bg-marigoldCream hover:bg-amber-100 text-amber-950 border border-marigoldSoft transition cursor-pointer"
+                  class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-terracotta hover:bg-terracottaHover text-white transition cursor-pointer"
                 >
-                  Go to Active (${activeItems.length})
+                  Back to Active (${activeItems.length})
                 </button>
               </div>
             </div>
           `;
-          document.getElementById('goActiveEmptyBtn')?.addEventListener('click', () => {
+
+          document.getElementById('backToActiveEmptyBtn')?.addEventListener('click', () => {
             currentTab = 'active';
             renderApp();
           });
           return;
         }
 
-        cardsList.innerHTML = completedItems.map((item) => renderCard(item, true)).join('');
+        cardsList.innerHTML = completedItems.map((item) => renderCard(item, true, highlightInfo)).join('');
       }
 
+      document.getElementById('jumpToHighlightedBtn')?.addEventListener('click', () => {
+        if (!highlightInfo || !highlightInfo.item) return;
+        const targetId = highlightInfo.item.id;
+        currentTab = completedMap[targetId] ? 'completed' : 'active';
+        selectedWeekFilter = 'ALL';
+        renderApp();
+        requestAnimationFrame(() => {
+          const el = document.getElementById(`card-${targetId}`);
+          if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+      });
+
+      document.getElementById('sendHighlightedNowBtn')?.addEventListener('click', () => {
+        if (!highlightInfo || !highlightInfo.item) return;
+        handleShareOnWhatsApp(highlightInfo.item);
+      });
+
       bindCardEvents();
+    }
+
+    function getResolvedInviteMessage() {
+      const seg = INVITE_SEGMENT_META[inviteState.segment] ? inviteState.segment : 'meta';
+      const cleanName = String(inviteState.recipientName || '').trim();
+      const greeting = cleanName ? `Hi ${cleanName},` : 'Hi Parent,';
+      const cleanLink = String(inviteState.groupLink || '').trim() || '[Paste WhatsApp Group Invite Link]';
+
+      if (inviteState.customTemplates && Object.prototype.hasOwnProperty.call(inviteState.customTemplates, seg)) {
+        return inviteState.customTemplates[seg]
+          .replace(/\{\{GREETING\}\}/g, greeting)
+          .replace(/\{\{GROUP_LINK\}\}/g, cleanLink);
+      }
+
+      return INVITE_SEGMENT_META[seg].buildDefault(greeting, cleanLink);
+    }
+
+    function renderOneToOneInviteCard() {
+      const linkInput = document.getElementById('groupInviteLinkInput');
+      const nameInput = document.getElementById('inviteRecipientNameInput');
+      const segTag = document.getElementById('inviteSegmentTag');
+      const displayEl = document.getElementById('inviteMessageDisplay');
+      const editorEl = document.getElementById('inviteMessageEditor');
+      const editBtn = document.getElementById('editInviteBtn');
+
+      if (!displayEl) return;
+
+      const seg = INVITE_SEGMENT_META[inviteState.segment] ? inviteState.segment : 'meta';
+
+      document.querySelectorAll('[data-invite-segment]').forEach((btn) => {
+        const isSelected = btn.getAttribute('data-invite-segment') === seg;
+        btn.className = isSelected
+          ? 'py-2 px-2 rounded-lg text-[11px] sm:text-xs font-extrabold bg-terracotta text-white shadow-sm transition cursor-pointer'
+          : 'py-2 px-2 rounded-lg text-[11px] sm:text-xs font-bold text-stone-600 hover:bg-white transition cursor-pointer';
+      });
+
+      if (document.activeElement !== linkInput) {
+        linkInput.value = inviteState.groupLink || '';
+      }
+      if (document.activeElement !== nameInput) {
+        nameInput.value = inviteState.recipientName || '';
+      }
+
+      segTag.textContent = INVITE_SEGMENT_META[seg].label;
+      const resolvedMsg = getResolvedInviteMessage();
+      displayEl.textContent = resolvedMsg;
+      if (document.activeElement !== editorEl) {
+        editorEl.value = resolvedMsg;
+      }
+
+      if (isEditingInvite) {
+        displayEl.classList.add('hidden');
+        editorEl.classList.remove('hidden');
+        editBtn.textContent = 'Done Editing';
+      } else {
+        displayEl.classList.remove('hidden');
+        editorEl.classList.add('hidden');
+        editBtn.textContent = 'Edit Text';
+      }
+    }
+
+    function bindOneToOneInviteEvents() {
+      document.querySelectorAll('[data-invite-segment]').forEach((btn) => {
+        const isSelected = btn.getAttribute('data-invite-segment') === seg;
+        btn.className = isSelected
+          ? 'py-2 px-2 rounded-lg text-[11px] sm:text-xs font-extrabold bg-terracotta text-white shadow-sm transition cursor-pointer'
+          : 'py-2 px-2 rounded-lg text-[11px] sm:text-xs font-bold text-stone-600 hover:bg-white transition cursor-pointer';
+      });
+
+      if (document.activeElement !== linkInput) {
+        linkInput.value = inviteState.groupLink || '';
+      }
+      if (document.activeElement !== nameInput) {
+        nameInput.value = inviteState.recipientName || '';
+      }
+
+      segTag.textContent = INVITE_SEGMENT_META[seg].label;
+      const resolvedMsg = getResolvedInviteMessage();
+      displayEl.textContent = resolvedMsg;
+      if (document.activeElement !== editorEl) {
+        editorEl.value = resolvedMsg;
+      }
+
+      if (inviteState.collapsed) {
+        bodyEl.classList.add('hidden');
+        toggleBtn.textContent = 'Show Invites';
+      } else {
+        bodyEl.classList.remove('hidden');
+        toggleBtn.textContent = 'Hide';
+      }
+
+      if (isEditingInvite) {
+        displayEl.classList.add('hidden');
+        editorEl.classList.remove('hidden');
+        editBtn.textContent = 'Done Editing';
+      } else {
+        displayEl.classList.remove('hidden');
+        editorEl.classList.add('hidden');
+        editBtn.textContent = 'Edit Text';
+      }
+    }
+
+    function bindOneToOneInviteEvents() {
+      document.getElementById('toggleInviteCardBtn')?.addEventListener('click', () => {
+        inviteState.collapsed = !inviteState.collapsed;
+        saveToStorage(STORAGE_KEYS.INVITE, inviteState);
+        renderOneToOneInviteCard();
+      });
+
+      document.querySelectorAll('[data-invite-segment]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          inviteState.segment = btn.getAttribute('data-invite-segment') || 'meta';
+          isEditingInvite = false;
+          saveToStorage(STORAGE_KEYS.INVITE, inviteState);
+          renderOneToOneInviteCard();
+        });
+      });
+
+      document.getElementById('groupInviteLinkInput')?.addEventListener('input', (e) => {
+        inviteState.groupLink = e.target.value;
+        saveToStorage(STORAGE_KEYS.INVITE, inviteState);
+        renderOneToOneInviteCard();
+      });
+
+      document.getElementById('inviteRecipientNameInput')?.addEventListener('input', (e) => {
+        inviteState.recipientName = e.target.value;
+        saveToStorage(STORAGE_KEYS.INVITE, inviteState);
+        renderOneToOneInviteCard();
+      });
+
+      document.getElementById('editInviteBtn')?.addEventListener('click', () => {
+        isEditingInvite = !isEditingInvite;
+        renderOneToOneInviteCard();
+      });
+
+      document.getElementById('inviteMessageEditor')?.addEventListener('input', (e) => {
+        const seg = INVITE_SEGMENT_META[inviteState.segment] ? inviteState.segment : 'meta';
+        if (!inviteState.customTemplates) inviteState.customTemplates = {};
+        inviteState.customTemplates[seg] = e.target.value;
+        saveToStorage(STORAGE_KEYS.INVITE, inviteState);
+      });
+
+      document.getElementById('copyInviteBtn')?.addEventListener('click', async () => {
+        const text = getResolvedInviteMessage();
+        let copied = false;
+        try {
+          if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+            await navigator.clipboard.writeText(text);
+            copied = true;
+          }
+        } catch {
+          copied = false;
+        }
+        if (!copied) {
+          try {
+            const temp = document.createElement('textarea');
+            temp.value = text;
+            temp.setAttribute('readonly', '');
+            temp.style.position = 'fixed';
+            temp.style.opacity = '0';
+            document.body.appendChild(temp);
+            temp.select();
+            copied = document.execCommand('copy');
+            document.body.removeChild(temp);
+          } catch {
+            copied = false;
+          }
+        }
+        const label = document.getElementById('copyInviteText');
+        if (copied && label) {
+          label.textContent = 'Copied!';
+          setTimeout(() => { label.textContent = 'Copy Invite'; }, 1600);
+          setBannerStatus('Copied <strong>1-on-1 Group Invite</strong> message to clipboard.', 'success');
+        }
+      });
+
+      document.getElementById('sendOneToOneInviteBtn')?.addEventListener('click', () => {
+        const cleanLink = String(inviteState.groupLink || '').trim();
+        if (!cleanLink) {
+          setBannerStatus(
+            'Paste your <strong>WhatsApp Group Invite Link</strong> (<code>https://chat.whatsapp.com/...</code>) in the box above first so parents can tap to join!',
+            'warning'
+          );
+          document.getElementById('groupInviteLinkInput')?.focus();
+          return;
+        }
+
+        const text = getResolvedInviteMessage();
+        const waUrl = `https://wa.me/?text=${encodeURIComponent(text)}`;
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+        setBannerStatus(
+          'Opened WhatsApp with your <strong>1-on-1 Group Invite</strong> ready — select the parent/student chat and tap Send!',
+          'success'
+        );
+      });
+    }
+
+    function renderWelcomeCard() {
+      const displayEl = document.getElementById('welcomeMessageDisplay');
+      const editorEl = document.getElementById('welcomeMessageEditor');
+      const editBtn = document.getElementById('editWelcomeBtn');
+      const sentBadge = document.getElementById('welcomeSentBadge');
+
+      if (!displayEl || !editorEl) return;
+
+      const msgText = welcomeState.text || DEFAULT_WELCOME_MESSAGE;
+      displayEl.textContent = msgText;
+      editorEl.value = msgText;
+
+      if (welcomeState.sentAt) {
+        sentBadge.textContent = `✓ ${welcomeState.sentAt}`;
+        sentBadge.classList.remove('hidden');
+        sentBadge.classList.add('inline-flex');
+      } else {
+        sentBadge.classList.add('hidden');
+        sentBadge.classList.remove('inline-flex');
+      }
+
+      if (isEditingWelcome) {
+        displayEl.classList.add('hidden');
+        editorEl.classList.remove('hidden');
+        editBtn.textContent = 'Done Editing';
+      } else {
+        displayEl.classList.remove('hidden');
+        editorEl.classList.add('hidden');
+        editBtn.textContent = 'Edit Message';
+      }
+    }
+
+    function bindWelcomeCardEvents() {
+      document.getElementById('editWelcomeBtn')?.addEventListener('click', () => {
+        isEditingWelcome = !isEditingWelcome;
+        renderWelcomeCard();
+      });
+
+      document.getElementById('welcomeMessageEditor')?.addEventListener('input', (e) => {
+        welcomeState.text = e.target.value;
+        saveToStorage(STORAGE_KEYS.WELCOME, welcomeState);
+      });
+
+      document.getElementById('copyWelcomeBtn')?.addEventListener('click', async () => {
+        const text = welcomeState.text || DEFAULT_WELCOME_MESSAGE;
+        let copied = false;
+        try {
+          if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+            await navigator.clipboard.writeText(text);
+            copied = true;
+          }
+        } catch {
+          copied = false;
+        }
+        if (!copied) {
+          try {
+            const temp = document.createElement('textarea');
+            temp.value = text;
+            temp.setAttribute('readonly', '');
+            temp.style.position = 'fixed';
+            temp.style.opacity = '0';
+            document.body.appendChild(temp);
+            temp.select();
+            copied = document.execCommand('copy');
+            document.body.removeChild(temp);
+          } catch {
+            copied = false;
+          }
+        }
+        const label = document.getElementById('copyWelcomeText');
+        if (copied && label) {
+          label.textContent = 'Copied!';
+          setTimeout(() => { label.textContent = 'Copy Message'; }, 1600);
+          setBannerStatus('Copied <strong>Group Welcome &amp; Rules</strong> message to clipboard.', 'success');
+        }
+      });
+
+      document.getElementById('shareWelcomeBtn')?.addEventListener('click', async () => {
+        const text = welcomeState.text || DEFAULT_WELCOME_MESSAGE;
+        let sharedViaSheet = false;
+
+        if (typeof navigator.share === 'function') {
+          try {
+            await navigator.share({
+              title: 'Varnam December Art Challenge — Rules & Welcome',
+              text
+            });
+            sharedViaSheet = true;
+          } catch (err) {
+            if (err && err.name === 'AbortError') return;
+          }
+        }
+
+        if (!sharedViaSheet) {
+          const waUrl = `https://wa.me/?text=${encodeURIComponent(text)}`;
+          window.open(waUrl, '_blank', 'noopener,noreferrer');
+        }
+
+        welcomeState.sentAt = formatCompletionTimestamp();
+        saveToStorage(STORAGE_KEYS.WELCOME, welcomeState);
+        renderWelcomeCard();
+        setBannerStatus(
+          'Opened WhatsApp with the <strong>Group Welcome &amp; Challenge Rules</strong> kickoff message!',
+          'success'
+        );
+      });
     }
 
     function bindCardEvents() {
@@ -1670,9 +2476,17 @@ Celebrate the final day of 2026 by sharing a collage or photo of your child's fa
       customCaptions = {};
       expandedCaptionIds.clear();
       saveToStorage(STORAGE_KEYS.CAPTIONS, customCaptions);
+      welcomeState.text = DEFAULT_WELCOME_MESSAGE;
+      isEditingWelcome = false;
+      saveToStorage(STORAGE_KEYS.WELCOME, welcomeState);
+      inviteState.customTemplates = {};
+      isEditingInvite = false;
+      saveToStorage(STORAGE_KEYS.INVITE, inviteState);
+      renderOneToOneInviteCard();
+      renderWelcomeCard();
       closeSetupDrawer();
       renderApp();
-      setBannerStatus('Restored default captions for Days 1 through 15.', 'info');
+      setBannerStatus('Restored default 1-on-1 invites, welcome rules, and captions for Days 1 through 15.', 'info');
     });
 
     // Week filter pill listeners
@@ -1684,6 +2498,12 @@ Celebrate the final day of 2026 by sharing a collage or photo of your child's fa
     });
 
     // Tab switching listeners
+    document.querySelectorAll('[data-main-tab]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        setMainTab(btn.getAttribute('data-main-tab'));
+      });
+    });
+
     document.getElementById('tabActiveBtn').addEventListener('click', () => {
       currentTab = 'active';
       renderApp();
@@ -1695,6 +2515,11 @@ Celebrate the final day of 2026 by sharing a collage or photo of your child's fa
     });
 
     // Initial Boot
+    setMainTab('activities');
+    bindOneToOneInviteEvents();
+    renderOneToOneInviteCard();
+    bindWelcomeCardEvents();
+    renderWelcomeCard();
     setBannerStatus(
       `Connected to <code>${escapeHtml(CONFIG.githubUser)}/${escapeHtml(CONFIG.repoName)}</code>. Ready to share Weeks 1–5 (Days 1–15)!`,
       'success'
